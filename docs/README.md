@@ -7,6 +7,7 @@ Welcome to the documentation hub for **NEVERFORGET AI** — a continual-learning
 ## Quick Navigation
 
 ### Release Candidate (`0.1.0-alpha`)
+- [Phase 6.6 GitHub Push & Security Report](release/phase_6_6_github_push_security_report.md) — `45bdec4` pushed, CI green, Dependabot enabled, still `PRIVATE`.
 - [Phase 6.5 Owner Decisions Report](release/phase_6_5_owner_decisions_report.md) — final owner identity, source-only policy & public transition guide.
 - [Phase 6.4 Public Readiness Report](release/phase_6_4_public_readiness_report.md) — CI green, privacy sanitized, exposure clean.
 - [Phase 6.3 GitHub Repository Report](release/phase_6_3_github_repository_report.md) — private repo `12205120/NEVERFORGET-AI` created & pushed.
