@@ -7,6 +7,7 @@ Welcome to the documentation hub for **NEVERFORGET AI** — a continual-learning
 ## Quick Navigation
 
 ### Release Candidate (`0.1.0-alpha`)
+- [Phase 6.2 Git Initialization Report](release/phase_6_2_git_initialization_report.md) — `main` branch, commit `aad91b7` (`592` files, local only).
 - [Phase 6.1 Git Preparation Report](release/phase_6_1_git_preparation_report.md) — Git check, ignore audit, secret scan & readiness.
 - [Initial Commit File Inventory](release/initial_commit_file_inventory.md) — `589` trackable files grouped & excluded list.
 - [Private GitHub Setup Guide](release/private_github_setup_guide.md) — owner manual guide (not executed).
