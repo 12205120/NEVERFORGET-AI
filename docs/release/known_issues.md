@@ -36,5 +36,5 @@ Honest inventory of unresolved engineering, research, security, and launch issue
 - **Missing root `LICENSE`:** Default copyright restrictions apply until the owner chooses and commits a license.
 - **No private reporting emails:** `CODE_OF_CONDUCT.md` and `SECURITY.md` await owner contact channels / GitHub Private Vulnerability Reporting.
 - **No Git repository / remote CI yet:** `.github/workflows/ci.yml` has not executed on GitHub-hosted runners.
-- **Stray sibling folder outside workspace:** Earlier session created `c:\Dell\NeverForget%20Ai` outside this workspace; owner should inspect/remove manually if unused.
+- **Stray sibling folder outside workspace:** Earlier session created `<PARENT_DIR>/NeverForget%20Ai` outside this workspace; owner should inspect/remove manually if unused.
 - **No recorded video demo:** Only a 2–4 minute recording shot list exists (`docs/demo/demo_walkthrough.md`).

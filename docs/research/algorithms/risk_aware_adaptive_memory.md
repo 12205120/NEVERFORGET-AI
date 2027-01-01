@@ -18,7 +18,7 @@ Weights are computed from smoothed proxy risks `r_t ≥ 0`:
 w_t = (r_t + \epsilon)^{\gamma}, \qquad \tilde{b}_t = (B - \sum b_j^{\mathrm{min}}) \cdot \frac{w_t}{\sum_{j=1}^{T} w_j}
 \]
 
-Integer quotas use iterative cap-aware **largest-remainder rounding** with deterministic lexicographic tie-breaking ([adaptive_allocation.py](file:///c:/Dell/NeverForget%20Ai/backend/app/research/memory/adaptive_allocation.py)). When `Σ b_min > B`, slots are distributed `1` per task ranked by `(-w_t, task_id)` so `Σ b_t ≤ B` always holds.
+Integer quotas use iterative cap-aware **largest-remainder rounding** with deterministic lexicographic tie-breaking ([adaptive_allocation.py](file:///<PARENT_DIR>/NeverForget%20Ai/backend/app/research/memory/adaptive_allocation.py)). When `Σ b_min > B`, slots are distributed `1` per task ranked by `(-w_t, task_id)` so `Σ b_t ≤ B` always holds.
 
 ## 2. Retained-Probe Forgetting-Risk Estimator
 Strictly **never** reads final test data or updates model weights:
@@ -30,7 +30,7 @@ Strictly **never** reads final test data or updates model weights:
 > **Proxy Bias Disclaimer:** `r_eff` is an **uncalibrated relative priority score**, not a probability of forgetting. Because the model replays those exact retained examples, degradation on retained probes can underestimate true population-level forgetting.
 
 ## 3. Dynamic Buffer Extension & Candidate-Pool Limitation
-Extends [replay_buffer.py](file:///c:/Dell/NeverForget%20Ai/backend/app/research/memory/replay_buffer.py) directly (zero duplicate buffer class) with `get_task_slice()`, `rebalance_to_quotas()`, and `insert_task_with_quota()`.
+Extends [replay_buffer.py](file:///<PARENT_DIR>/NeverForget%20Ai/backend/app/research/memory/replay_buffer.py) directly (zero duplicate buffer class) with `get_task_slice()`, `rebalance_to_quotas()`, and `insert_task_with_quota()`.
 - **No hidden candidate pool:** Only currently retained samples and the incoming task's training split are eligible.
 - **Eviction irreversibility:** Once a task's examples are evicted to satisfy `Σ b_t ≤ B`, a later quota increase **cannot recover** discarded examples. Consequently, total occupancy can remain `< B` if a task's quota grows beyond its surviving sample count.
 

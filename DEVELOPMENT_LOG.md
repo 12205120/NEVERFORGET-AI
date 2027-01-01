@@ -8,7 +8,7 @@
 ### Decisions & Implementation Log
 
 1. **Workspace Inspection**
-   - Confirmed `c:\Dell\NeverForget Ai` was empty.
+   - Confirmed `<REPO_ROOT>` was empty.
    - Verified Node.js `v22.22.0` and npm `10.9.4` (no pnpm present; used npm).
 
 2. **Project Scaffold & Tooling**
@@ -897,7 +897,7 @@
   - `C2`: `comparison_validator.py` L96–L108 and `sequential_runner.py` L821–L833 mislabel RAAMA metadata; `sequential_runner.py` L338–L353 omits `epsilon`.
   - `C3`: `replay_buffer.py` L398–L427 and `raama.py` L534–L549 omit `_rng` / `_policy_rng` (and RAAMA replay fields) during checkpoint deserialization.
   - `C4`: `sequential_runner.py` L754 writes `eval_matrix.values` (all `None` for regression) into `ResearchEvaluation.evaluation_matrix`.
-- **Evidence & Reproducibility Gaps:** Zero persisted DB/checkpoint/CSV artifacts inside `c:\Dell\NeverForget Ai`; no Git repository; PostgreSQL absent locally; CPU-only `torch 2.16.0+cpu`; synthetic-only `R^4` benchmarks (`T ≤ 3`); untuned baselines; missing modern replay baselines (MIR/DER++/CBRS); incomplete literature review (11 unverified entries, missing EWC/LwF/iCaRL/CBRS/CL surveys/empirical Fisher critique).
+- **Evidence & Reproducibility Gaps:** Zero persisted DB/checkpoint/CSV artifacts inside `<REPO_ROOT>`; no Git repository; PostgreSQL absent locally; CPU-only `torch 2.16.0+cpu`; synthetic-only `R^4` benchmarks (`T ≤ 3`); untuned baselines; missing modern replay baselines (MIR/DER++/CBRS); incomplete literature review (11 unverified entries, missing EWC/LwF/iCaRL/CBRS/CL surveys/empirical Fisher critique).
 
 ### Documentation Added
 - `docs/research/publication/repository_audit.md`
@@ -1319,3 +1319,37 @@
 
 ### Stop Condition
 - **STOP after Phase 6.2.** Awaiting owner approval before GitHub setup.
+
+---
+
+## Phase 6.3 — GitHub Repository Creation & Connection
+
+### Date
+2027-01-01
+
+### Summary
+- Created private repository **`https://github.com/12205120/NEVERFORGET-AI`** under account **`12205120`** (empty, no auto-README/LICENSE/.gitignore).
+- Connected `origin` (`https://github.com/12205120/NEVERFORGET-AI.git`) and pushed `main` cleanly (no force-push, no tags, no releases).
+- Verified directly via GitHub API: `visibility: private`, `default_branch: main`, both commits present (`2c0442d`, `aad91b7`), **`593` blobs** (exact 1:1 match), `0` forbidden files uploaded, CI workflow run `53093984074` triggered.
+- Inspected security settings read-only (Dependabot disabled, PVR/secret scanning unavailable or disabled on private repo plan — no silent edits made).
+- Created `docs/release/phase_6_3_github_repository_report.md` and updated `docs/README.md` + `DEVELOPMENT_LOG.md` locally (left uncommitted pending owner approval).
+
+### Stop Condition
+- **STOP after Phase 6.3.** Repository remains **PRIVATE** awaiting explicit owner approval for public transition.
+
+---
+
+## Phase 6.4 — Public Release Readiness Remediation
+
+### Date
+2027-01-01
+
+### Summary
+- **CI verified GREEN:** GitHub Actions run `53093984074` (`Frontend Checks` and `Backend Checks (CPU-only)`) both `completed / success`.
+- **Privacy sanitization:** replaced `Users\DELL` and local `<REPO_ROOT>` Windows paths across `29` tracked docs/manifest files (`0` remaining `Users\DELL` hits, valid JSON, `0` broken links, scientific results untouched).
+- **Public exposure audit (`593` tracked files):** `0` forbidden files, `0` secret hits, `0` real personal emails, official Apache-2.0 `LICENSE` SHA-256 matched.
+- **Security & license review:** confirmed GitHub security features available upon public transition; documented owner-only decisions (emails, copyright attribution, `LGPL-3.0-only` `psycopg` distribution model).
+- **Added `docs/release/phase_6_4_public_readiness_report.md`** and committed Phase 6.3–6.4 docs in a separate commit (did **not** amend, force-push, or change visibility).
+
+### Verdict
+- **`CONDITIONALLY READY`** — repository remains **`PRIVATE`** awaiting explicit owner approval for public transition.

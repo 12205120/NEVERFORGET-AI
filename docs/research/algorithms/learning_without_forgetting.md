@@ -5,7 +5,7 @@ Learning without Forgetting (LwF) is a knowledge-distillation continual-learning
 
 ## Mathematical Formulation & Loss Convention
 
-Implemented in [lwf.py](file:///c:/Dell/NeverForget%20Ai/backend/app/research/algorithms/lwf.py) (`compute_distillation_loss`):
+Implemented in [lwf.py](file:///<PARENT_DIR>/NeverForget%20Ai/backend/app/research/algorithms/lwf.py) (`compute_distillation_loss`):
 
 \[
 L_{\mathrm{KD}} = T^2 \cdot D_{\mathrm{KL}}\!\left(p_{\mathrm{teacher}}^T \;\middle\|\; p_{\mathrm{student}}^T\right)

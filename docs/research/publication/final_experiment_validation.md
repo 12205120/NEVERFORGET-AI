@@ -1,7 +1,7 @@
 # Phase 4.5 — Final Experiment Evidence Validation
 
 **Audit Date:** 2026-12-30  
-**Canonical Raw Report Inspected:** `C:\Users\DELL\.gemini\antigravity\brain\8c6032ea-b81d-4d52-a3d3-c134248ad052\scratch\phase39_report.json` (`55,552 B`, `208` runs, `0` failed).
+**Canonical Raw Report Inspected:** `<ARTIFACT_DIR>/scratch/phase39_report.json` (`55,552 B`, `208` runs, `0` failed).
 
 ---
 
@@ -30,7 +30,7 @@ While all **tables, figure CSVs, fill ratios, and Holm–Bonferroni adjusted p-v
 ---
 
 ## 3. Repository Persistence & Missing Evidence
-- **Persisted artifacts in repo (`c:\Dell\NeverForget Ai\backend\`):** **ZERO** (no `.db`, `.pt`, `.csv`, or `storage/` directory inside workspace).
+- **Persisted artifacts in repo (`<REPO_ROOT>/backend\`):** **ZERO** (no `.db`, `.pt`, `.csv`, or `storage/` directory inside workspace).
 - **Real-world benchmarks executed:** **ZERO** (only synthetic `R⁴` tabular benchmarks, $N=200$, $T=2\text{--}3$, CPU-only `torch 2.16.0+cpu`, `cuda_available: false`).
 - **Tuned baseline comparisons:** **NONE** (fixed hand-picked defaults used).
 - **Demo data contamination check:** **Clean** — zero frontend `DEMO DATA` entered any validation script, JSON report, figure, table, or manuscript claim.

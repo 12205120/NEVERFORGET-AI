@@ -7,6 +7,8 @@ Welcome to the documentation hub for **NEVERFORGET AI** — a continual-learning
 ## Quick Navigation
 
 ### Release Candidate (`0.1.0-alpha`)
+- [Phase 6.4 Public Readiness Report](release/phase_6_4_public_readiness_report.md) — CI green, privacy sanitized, exposure clean (`CONDITIONALLY READY`).
+- [Phase 6.3 GitHub Repository Report](release/phase_6_3_github_repository_report.md) — private repo `12205120/NEVERFORGET-AI` created & pushed.
 - [Phase 6.2 Git Initialization Report](release/phase_6_2_git_initialization_report.md) — `main` branch, commit `aad91b7` (`592` files, local only).
 - [Phase 6.1 Git Preparation Report](release/phase_6_1_git_preparation_report.md) — Git check, ignore audit, secret scan & readiness.
 - [Initial Commit File Inventory](release/initial_commit_file_inventory.md) — `589` trackable files grouped & excluded list.

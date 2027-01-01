@@ -1,6 +1,6 @@
 # Phase 4.4 — Figure & Table Data Provenance Registry
 
-**Source Report:** `C:\Users\DELL\.gemini\antigravity\brain\8c6032ea-b81d-4d52-a3d3-c134248ad052\scratch\phase39_report.json`  
+**Source Report:** `<ARTIFACT_DIR>/scratch/phase39_report.json`  
 **Suite ID:** `phase39_validation_v1` · **Report Timestamp:** `2026-12-30T03:33:53.672554+00:00`  
 **Environment:** CPU-only `torch 2.16.0+cpu` (`cuda_available: false`), `python 3.14.2`, `numpy 2.6.0`, `scipy 1.18.1`, `matplotlib 3.11.2`.  
 **Data Provenance Class:** `MEASURED_VALIDATION_DATA` (synthetic benchmark `synthetic_domain_il_heterogeneous_3task` — **zero** frontend `DEMO DATA` used).

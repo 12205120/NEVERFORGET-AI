@@ -1,6 +1,6 @@
 # Phase 4.3 — Technical & Academic Quality Review
 
-**Reviewed Artifact:** [manuscript.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/manuscript.md)  
+**Reviewed Artifact:** [manuscript.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/manuscript.md)  
 **Reviewer Verdict:** **Draft is scientifically honest and structurally complete, NOT submission-ready.**
 
 ---

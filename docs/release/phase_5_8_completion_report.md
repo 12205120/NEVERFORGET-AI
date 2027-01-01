@@ -35,7 +35,7 @@
 ## 5. Remaining Release Blockers (Before Public Launch)
 1. **Owner contact placeholders:** replace `[OWNER_SECURITY_EMAIL]` and `[OWNER_CONDUCT_EMAIL]` in `SECURITY.md`, `CODE_OF_CONDUCT.md`, and `CONTRIBUTING.md`.
 2. **Copyright attribution & `LGPL-3.0` sign-off:** decide legal copyright notice (official Apache-2.0 `LICENSE` already applied) and confirm source-only vs. binary redistribution model for `psycopg`/`psycopg-binary` (`LGPL-3.0-only`).
-3. **Optional clean-up / polish:** `DELETE /api/v1/tasks/{id}` returns `405` (no route implemented); optional scrubbing of local Windows paths in `23` historical docs; `ruff`/`mypy` not installed in local `.venv`; stray sibling folder `c:\Dell\NeverForget%20Ai`.
+3. **Optional clean-up / polish:** `DELETE /api/v1/tasks/{id}` returns `405` (no route implemented); optional scrubbing of local Windows paths in `23` historical docs; `ruff`/`mypy` not installed in local `.venv`; stray sibling folder `<PARENT_DIR>/NeverForget%20Ai`.
 4. **Manual Git & GitHub launch:** `.git` remains uninitialized; no commits, tags, pushes, or releases executed.
 
 ## 6. Honest Readiness Assessment

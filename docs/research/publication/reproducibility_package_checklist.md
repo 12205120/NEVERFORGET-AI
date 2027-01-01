@@ -5,7 +5,7 @@
 | # | Reproducibility Component | Status | Notes / Gap |
 |---:|---|---|---|
 | 1 | Source code available locally | **Yes** | `backend/app/research/*`, `backend/app/ml/*` |
-| 2 | Git commit pinning / tag | **NO** | **No Git repository initialized** in `c:\Dell\NeverForget Ai`. |
+| 2 | Git commit pinning / tag | **NO** | **No Git repository initialized** in `<REPO_ROOT>`. |
 | 3 | Dependency versions documented | **Partial** | `requirements.txt` & `requirements-ml.txt` (incl. `matplotlib>=3.9,<4.0`, `scipy>=1.14,<2.0`); **missing exact `pip freeze` lockfile**. |
 | 4 | Environment config template | **Yes** | `backend/.env.example`, `.env.example` (zero real credentials/secrets exposed). |
 | 5 | Dataset instructions & SHA-256 checksums | **Partial** | Synthetic benchmarks deterministic (`benchmarks.py`); real dataset download/checksum manifests **missing**. |
@@ -15,4 +15,4 @@
 | 9 | Evaluation & figure-generation scripts | **Yes** | `backend/app/research/publication/pipeline.py` (CLI-invocable). |
 | 10 | Hardware requirements documented | **Yes** | CPU-only `torch 2.16.0+cpu` (`cuda_available: false`); GPU not yet validated. |
 | 11 | PostgreSQL integration verified | **NO** | PostgreSQL absent locally (`1` test skipped). |
-| 12 | Licensing / privacy / secret hygiene | **Yes (clean)** | Synthetic NumPy data only; no private datasets, credentials, or PII included. *(Note: replace absolute local Windows user path `C:\Users\DELL\...` before external distribution!)* |
+| 12 | Licensing / privacy / secret hygiene | **Yes (clean)** | Synthetic NumPy data only; no private datasets, credentials, or PII included. *(Note: replace absolute local Windows user path `<USER_HOME>\...` before external distribution!)* |

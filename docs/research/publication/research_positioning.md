@@ -11,7 +11,7 @@
 | Dimension | Position |
 |---|---|
 | **Research Domain** | Continual Learning — Fixed-Budget Episodic Replay Allocation |
-| **Verified Literature Anchors** | **27 primary references** verified via web search ([related_work_review.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/related_work_review.md)), spanning McCloskey & Cohen (1989) through Smith et al. (2024, AMR). |
+| **Verified Literature Anchors** | **27 primary references** verified via web search ([related_work_review.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/related_work_review.md)), spanning McCloskey & Cohen (1989) through Smith et al. (2024, AMR). |
 | **Closest Prior Work** | **MIR** (Aljundi et al. 2019 — lookahead-gradient *retrieval*), **AMR** (Smith et al. 2024 — abundant-memory MAB *sampling*), **ASER** (Shim et al. 2021 — Shapley *sample* value), **CBRS** (Chrysakis & Moens 2020 — *class-balanced* storage). |
 | **Primary Refined RQ** | *Under a strictly fixed replay budget `B` (no hidden pool), when does gradient-free task-level forgetting-risk quota reallocation improve retention over uniform/stream-balanced replay, and when do eviction irreversibility or probe bias prevent any benefit?* |
 | **Most Viable Paper Framing** | **Empirical / boundary-condition study** (investigating **G2 + G4 + G5**: probe validity, budget-threshold crossover & eviction irreversibility, compute-efficiency Pareto) — **not** a "novel SOTA algorithm" claim. |
@@ -30,10 +30,10 @@ Once real benchmarks (`E1`–`E11`) complete cleanly, **choose the honest paper 
 
 ## 3. Complete Phase 4.2 Document Suite
 
-1. [related_work_review.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/related_work_review.md) — 27 verified primary references (plus correction of HAL 2020 → 2021 and De Lange early-access vs print year).
-2. [related_methods_comparison.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/related_methods_comparison.md) — 15-method matrix tagged `[P]`/`[I]`/`[R]`/`[U]`.
-3. [research_gap_analysis.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/research_gap_analysis.md) — 6 candidate gaps honestly evaluated.
-4. [refined_research_questions.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/refined_research_questions.md) — Refined primary RQ + `RQ1`–`RQ7` + `RQ5b` measurability audit.
-5. [contribution_statement.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/contribution_statement.md) — Confirmed, proposed, and empirically supported tiers + prohibited claims.
-6. [evidence_requirements.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/evidence_requirements.md) — 11-row (`E1`–`E11`) pre-paper experiment checklist.
-7. [research_positioning.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/research_positioning.md) — This executive summary.
+1. [related_work_review.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/related_work_review.md) — 27 verified primary references (plus correction of HAL 2020 → 2021 and De Lange early-access vs print year).
+2. [related_methods_comparison.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/related_methods_comparison.md) — 15-method matrix tagged `[P]`/`[I]`/`[R]`/`[U]`.
+3. [research_gap_analysis.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/research_gap_analysis.md) — 6 candidate gaps honestly evaluated.
+4. [refined_research_questions.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/refined_research_questions.md) — Refined primary RQ + `RQ1`–`RQ7` + `RQ5b` measurability audit.
+5. [contribution_statement.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/contribution_statement.md) — Confirmed, proposed, and empirically supported tiers + prohibited claims.
+6. [evidence_requirements.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/evidence_requirements.md) — 11-row (`E1`–`E11`) pre-paper experiment checklist.
+7. [research_positioning.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/research_positioning.md) — This executive summary.

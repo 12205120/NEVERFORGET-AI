@@ -12,7 +12,7 @@
 5. **Pin Smith et al. (2024) deep link:** Update `references.bib` & `manuscript.md` Ref #23 with `arXiv:2404.12526`, pp. `3605–3615`, and CVF Open Access URL.
 
 ## P1 — Essential Scientific & Reproducibility Milestones
-6. **Initialize Git + archive bundle (`M1`, `H4`):** Commit repo (clean `.gitignore`), generate `pip freeze` lockfile, remove absolute local paths (`C:\Users\DELL\...`) from exported manifests, and verify PostgreSQL tests (`0` skipped).
+6. **Initialize Git + archive bundle (`M1`, `H4`):** Commit repo (clean `.gitignore`), generate `pip freeze` lockfile, remove absolute local paths (`<USER_HOME>\...`) from exported manifests, and verify PostgreSQL tests (`0` skipped).
 7. **Persist per-seed raw arrays & stage-wise matrices:** Extend runner JSON output to unlock **`fig3`** ($A_0 \dots A_T$), **`fig9`** (per-task risk/quota series), $F_2$/$\mathrm{ret}_{\text{best}}$ CIs, and independent raw-array recomputation.
 8. **Real-world multi-task benchmarks (`H1`, `E3`):** Add image & real tabular loaders (`adapters.py`, `model_registry.py`) and evaluate **≥ 3 standard benchmarks with `T ≥ 5–10` tasks** (e.g., Split-MNIST, Permuted-MNIST, Split-CIFAR-10/100, real domain-shift tabular).
 9. **Fair baseline tuning & modern replay baselines (`H2`, `E1`–`E2`):** Validation-split hyperparameter tuning (zero test access!), true-Fisher EWC option, multi-head LwF option, Joint-training upper bound, and **CBRS + DER++ + MIR**.

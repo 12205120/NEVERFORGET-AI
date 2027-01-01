@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-30  
 **Epistemic Legend:**
-- **[P]** Verified published method design (see [related_work_review.md](file:///c:/Dell/NeverForget%20Ai/docs/research/publication/related_work_review.md)).
+- **[P]** Verified published method design (see [related_work_review.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/publication/related_work_review.md)).
 - **[I]** Interpretation / comparison judgment for positioning purposes.
 - **[R]** Actual verified implementation in NEVERFORGET AI repository.
 - **[U]** Unverified assumption requiring full-text or experimental confirmation.

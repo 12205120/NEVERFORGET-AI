@@ -1,6 +1,6 @@
 # Fair Comparison Protocol (Phase 3.7)
 
-Implemented in [comparison_validator.py](file:///c:/Dell/NeverForget%20Ai/backend/app/research/evaluation/comparison_validator.py) and enforced prior to statistical ranking.
+Implemented in [comparison_validator.py](file:///<PARENT_DIR>/NeverForget%20Ai/backend/app/research/evaluation/comparison_validator.py) and enforced prior to statistical ranking.
 
 ## Blocking Invariants (`strictly_comparable = False` if violated)
 1. **Task sequence & version:** Identical `sequence_id` and `sequence_version`.

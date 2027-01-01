@@ -4,7 +4,7 @@
 Python environment `backend/.venv` with `matplotlib>=3.9,<4.0`, `numpy>=2.0`, `scipy>=1.14`, `torch>=2.9`.
 
 ```powershell
-cd "c:\Dell\NeverForget Ai\backend"
+cd "<REPO_ROOT>/backend"
 .\.venv\Scripts\pip.exe install -r requirements-ml.txt
 ```
 
@@ -12,11 +12,11 @@ cd "c:\Dell\NeverForget Ai\backend"
 Run the deterministic CLI pipeline against any Phase 3.9–format JSON report:
 
 ```powershell
-cd "c:\Dell\NeverForget Ai\backend"
+cd "<REPO_ROOT>/backend"
 .\.venv\Scripts\python.exe -m app.research.publication.pipeline `
-  --report "C:\Users\DELL\.gemini\antigravity\brain\8c6032ea-b81d-4d52-a3d3-c134248ad052\scratch\phase39_report.json" `
-  --figures-dir "c:\Dell\NeverForget Ai\docs\research\publication\figures" `
-  --tables-dir "c:\Dell\NeverForget Ai\docs\research\publication\tables"
+  --report "<ARTIFACT_DIR>/scratch/phase39_report.json" `
+  --figures-dir "<REPO_ROOT>/docs\research\publication\figures" `
+  --tables-dir "<REPO_ROOT>/docs\research\publication\tables"
 ```
 
 ## 3. Outputs Produced
@@ -40,7 +40,7 @@ cd "c:\Dell\NeverForget Ai\backend"
 
 ## 4. Running Visualization Unit Tests
 ```powershell
-cd "c:\Dell\NeverForget Ai\backend"
+cd "<REPO_ROOT>/backend"
 .\.venv\Scripts\pytest.exe -v app/research/publication/tests
 ```
 Tests run exclusively on isolated `tmp_path` fixtures marked `TEST_FIXTURE` and never touch `docs/research/publication/`.

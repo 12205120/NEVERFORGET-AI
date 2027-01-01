@@ -25,7 +25,7 @@ This checklist separates **technical verification completed by engineering** fro
 
 ### Infrastructure & Quality Sign-Off
 - [x] **PostgreSQL 16 live verification:** Completed on `neverforget_ai_release_test` (`0005_sequential_tasks (head)`, `0` metadata drift, `84 passed / 0 skipped`, `dataset_delete_guard_409` fixed; see [postgresql_live_verification.md](postgresql_live_verification.md)).
-- [ ] **Stray sibling directory:** Inspect/remove `c:\Dell\NeverForget%20Ai` outside the workspace if unused.
+- [ ] **Stray sibling directory:** Inspect/remove `<PARENT_DIR>/NeverForget%20Ai` outside the workspace if unused.
 
 ### GitHub Publication Authorization
 - [ ] **Repository visibility:** Confirm **private first** (recommended) vs. **public**.

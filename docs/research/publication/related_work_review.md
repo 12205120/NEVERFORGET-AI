@@ -4,7 +4,7 @@
 **Verified References:** **22 primary papers** (bibliographic metadata verified via web search against arXiv, ACM, IEEE, PNAS, PMLR, AAAI, CVF, and *Nature Machine Intelligence* records; replaces the unverified 11-entry draft from Phase 3.8).  
 **Integrity Note:** Method summaries below reflect published abstracts and verified primary metadata. Full-text mathematical proofs and exact hyperparameter tables of external papers should still be cross-checked directly from PDFs before citing fine-grained numerical claims in a final manuscript.
 
-> **Correction Caught During Verification:** In the earlier Phase 3.8 draft ([adaptive_memory_allocation_review.md](file:///c:/Dell/NeverForget%20Ai/docs/research/literature/adaptive_memory_allocation_review.md)), **HAL** (`arXiv:2002.08165`) was listed as `AAAI 2020`; verified venue is **AAAI 2021**. **De Lange et al.** was early-access 2021, print **IEEE TPAMI Vol. 44, No. 7, July 2022**.
+> **Correction Caught During Verification:** In the earlier Phase 3.8 draft ([adaptive_memory_allocation_review.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/literature/adaptive_memory_allocation_review.md)), **HAL** (`arXiv:2002.08165`) was listed as `AAAI 2020`; verified venue is **AAAI 2021**. **De Lange et al.** was early-access 2021, print **IEEE TPAMI Vol. 44, No. 7, July 2022**.
 
 ---
 

@@ -11,7 +11,7 @@
 ---
 
 ## 1. Research Questions
-See [research_questions.md](file:///c:/Dell/NeverForget%20Ai/docs/research/validation/research_questions.md) for the full RQ1–RQ7 table mapped to measured outcomes.
+See [research_questions.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/validation/research_questions.md) for the full RQ1–RQ7 table mapped to measured outcomes.
 
 ## 2. Hypotheses
 - **H1:** Risk-aware dynamic replay quota allocation improves final average performance and reduces forgetting compared with static Uniform Replay at fixed budget `B`.
@@ -19,10 +19,10 @@ See [research_questions.md](file:///c:/Dell/NeverForget%20Ai/docs/research/valid
 - **Outcome:** **H0 is NOT rejected.**
 
 ## 3. Literature Positioning
-See [adaptive_memory_allocation_review.md](file:///c:/Dell/NeverForget%20Ai/docs/research/literature/adaptive_memory_allocation_review.md). Substantial conceptual overlap exists with MIR, ASER, HAL, Toneva et al., and Rainbow Memory. **No novelty claim is made.**
+See [adaptive_memory_allocation_review.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/literature/adaptive_memory_allocation_review.md). Substantial conceptual overlap exists with MIR, ASER, HAL, Toneva et al., and Rainbow Memory. **No novelty claim is made.**
 
 ## 4. Experimental Design
-Full Cartesian preview: `288` runs (`max_auto_runs = 200` safety guard triggered). Decomposed suite executed `208` completed runs across Studies A–F with `0` failed runs. Details in [experimental_design.md](file:///c:/Dell/NeverForget%20Ai/docs/research/validation/experimental_design.md).
+Full Cartesian preview: `288` runs (`max_auto_runs = 200` safety guard triggered). Decomposed suite executed `208` completed runs across Studies A–F with `0` failed runs. Details in [experimental_design.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/validation/experimental_design.md).
 
 ## 5. Benchmarks & Task Sequences
 - `synthetic_domain_il_heterogeneous_3task`: 3-task $\mathbb{R}^4$ binary Domain-IL (`["het_t0", "het_t1", "het_t2"]`), shared head `["d0", "d1"]`, `simple_mlp [32, 16]`, `epochs=10`, `batch_size=16`, `lr=0.015`, `fresh_optimizer_per_task`.
@@ -47,7 +47,7 @@ Full Cartesian preview: `288` runs (`max_auto_runs = 200` safety guard triggered
 - `B = 24`: Reservoir `0.7283` > RAAMA `0.7150` (`21.8/24`) > Uniform `0.6817`
 - `B = 48`: RAAMA `0.7450` (`43.2/48`) > Uniform `0.7300` > Reservoir `0.7100`
 - `B = 72`: RAAMA `0.7433` (`68.8/72`) > Uniform `0.7317` > Reservoir `0.7267`  
-Full table in [robustness_analysis.md](file:///c:/Dell/NeverForget%20Ai/docs/research/validation/robustness_analysis.md).
+Full table in [robustness_analysis.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/validation/robustness_analysis.md).
 
 ## 9. Task-Order Configurations — Study C (`B = 30`, `n = 5`, separate from seeds)
 - `original`: RAAMA `0.7267` vs Uniform `0.7283` (`Δ = -0.0017`)
@@ -56,7 +56,7 @@ Full table in [robustness_analysis.md](file:///c:/Dell/NeverForget%20Ai/docs/res
 - `perm_3`: RAAMA `0.6800` vs Uniform `0.6833` (`Δ = -0.0033`)
 
 ## 10. Ablation Results — Study D (`B = 30`, `n = 5`)
-Highest `A_2`: `uniform_control` & `no_risk_estimation` (`0.7350 ± 0.0149`). Full `raama`: `0.7267 ± 0.0599`. Worst: `update_freq_2` & `no_rebalancing` (`0.6783 ± 0.0488`), `sensitivity_2.0` (`0.6983 ± 0.0505`). Full matrix in [ablation_studies.md](file:///c:/Dell/NeverForget%20Ai/docs/research/validation/ablation_studies.md).
+Highest `A_2`: `uniform_control` & `no_risk_estimation` (`0.7350 ± 0.0149`). Full `raama`: `0.7267 ± 0.0599`. Worst: `update_freq_2` & `no_rebalancing` (`0.6783 ± 0.0488`), `sensitivity_2.0` (`0.6983 ± 0.0505`). Full matrix in [ablation_studies.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/validation/ablation_studies.md).
 
 ## 11. Risk-Estimator Analysis — Study E (Strictly Causal `stage 1 -> 2`, `n = 16`)
 - `spearman_rho = 0.452651` (`p = 0.078313`)
@@ -96,7 +96,7 @@ Highest `A_2`: `uniform_control` & `no_risk_estimation` (`0.7350 ± 0.0149`). Fu
 | `raama_risk_30` | `0.3851` | `0.3743` | `0.0033` | `0.0036` | `0.0028` | `2,640` | `207,950` |
 
 ## 14. Failure Analysis
-3 signals raised (`underperforms_uniform` high, `eviction_irreversibility_under_utilization` medium, `high_seed_instability` medium). Full details in [failure_analysis.md](file:///c:/Dell/NeverForget%20Ai/docs/research/validation/failure_analysis.md).
+3 signals raised (`underperforms_uniform` high, `eviction_irreversibility_under_utilization` medium, `high_seed_instability` medium). Full details in [failure_analysis.md](file:///<PARENT_DIR>/NeverForget%20Ai/docs/research/validation/failure_analysis.md).
 
 ## 15. Limitations
 1. Synthetic low-dimensional tabular benchmark (`R^4`, 3 tasks) does not generalize directly to high-dimensional vision/NLP continual learning.

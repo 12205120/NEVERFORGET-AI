@@ -17,7 +17,7 @@ Separated strictly into mandatory public-release gates, recommended polish, opti
 ## 2. Recommended Before Public Release
 - [ ] Review and optionally scrub Windows local path strings (`C:\Users\...` / `c:\Dell\...`) from the `23` older Phase 3–4 research docs.
 - [ ] Add a `postgres:16` service container job to `.github/workflows/ci.yml` so live PostgreSQL checks run automatically on PRs.
-- [ ] Inspect/remove the stray sibling directory `c:\Dell\NeverForget%20Ai` outside this workspace if unused.
+- [ ] Inspect/remove the stray sibling directory `<PARENT_DIR>/NeverForget%20Ai` outside this workspace if unused.
 - [ ] Add `"license": "Apache-2.0"` to `package.json` and `license = "Apache-2.0"` to `backend/pyproject.toml` if preparing package releases.
 - [ ] Review `fig1_cl_evaluation_overview.png` minor arc-to-caption proximity if featuring publication figures on the homepage.
 

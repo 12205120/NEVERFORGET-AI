@@ -16,7 +16,7 @@
 3. Click **Create repository**.
 
 ## 3. Initialize Local Git & Make the First Commit (Manually)
-Run in PowerShell from the repository root (`c:\Dell\NeverForget Ai`):
+Run in PowerShell from the repository root (`<REPO_ROOT>`):
 
 ```powershell
 # 1. Initialize with default branch 'main'
