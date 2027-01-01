@@ -1353,3 +1353,31 @@
 
 ### Verdict
 - **`CONDITIONALLY READY`** — repository remains **`PRIVATE`** awaiting explicit owner approval for public transition.
+
+---
+
+## Owner Identity & Contact Details Applied Locally
+
+### Date
+2027-01-01
+
+### Changes (Local Only — NOT Pushed)
+- Updated `LICENSE` Appendix line 190 ONLY: `Copyright 2026-2027 Rameez Shaik` (official Apache-2.0 terms byte-for-byte intact).
+- Updated `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `README.md`, `docs/release/owner_contact_configuration.md`, `docs/release/github_security_setup.md`, `docs/release/owner_signoff_checklist.md`, `docs/release/owner_approval_checklist.md`, and `docs/release/license_application_record.md` with owner-supplied personal contact `shaikrameezshaik02@gmail.com`.
+- Repository remains **`PRIVATE`**; no commit, push, tag, release, or visibility change performed.
+
+---
+
+## Phase 6.5 — Final Owner Decisions & Release Preparation
+
+### Date
+2027-01-01
+
+### Summary
+- Owner confirmed: copyright holder `Rameez Shaik`, personal email `shaikrameezshaik02@gmail.com` for both security & conduct, `Apache-2.0`, and **`SOURCE-ONLY`** distribution for `v0.1.0-alpha` (no bundled `psycopg`/`psycopg-binary`, installers, or containers).
+- Updated `docs/release/final_dependency_license_inventory.md`, `docs/development/third_party_licenses.md`, `docs/release/owner_approval_checklist.md`, `docs/release/owner_signoff_checklist.md`, `docs/README.md`, and created `docs/release/phase_6_5_owner_decisions_report.md`.
+- Verified live: frontend `typecheck` (`0`), `lint` (`0`), `test:api` (`15/15`), `build` (`16.58s`); backend `pytest` with live PostgreSQL 16 (`84 passed, 0 skipped, 1 warning` in `31.13s`); GitHub Actions CI `53093984074` (`completed / success`).
+- Committed locally (NOT pushed): `docs: finalize owner attribution and source-only release policy` (preserving `d5a6601`, `2c0442d`, `aad91b7`).
+
+### Stop Condition
+- **STOP after Phase 6.5.** Repository remains **`PRIVATE`** awaiting explicit approval for final push and public transition.

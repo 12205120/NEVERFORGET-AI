@@ -1,26 +1,25 @@
 # Owner Contact Configuration Record
 
-> **No Real Email Addresses Stored:** Per Phase 5.7 instructions, this repository does **not** store personal email addresses during pre-launch preparation. Both placeholders below are **NOT operational** until replaced by the owner before public release.
+**Copyright Owner:** `Rameez Shaik` (`Copyright 2026-2027 Rameez Shaik`)  
+**Repository Status:** **PRIVATE** (`https://github.com/12205120/NEVERFORGET-AI`) — no public launch or visibility change performed.
 
-## Contact Placeholders
+## Configured Personal Contacts
 
-| Purpose | Placeholder String | Current Status | Where Used |
+| Purpose | Configured Email | Where Applied | Status |
 | --- | --- | --- | --- |
-| **Security vulnerabilities** | `[OWNER_SECURITY_EMAIL]` | **Placeholder — NOT active** | `SECURITY.md`, `CONTRIBUTING.md`, `docs/release/github_security_setup.md` |
-| **Code of Conduct concerns** | `[OWNER_CONDUCT_EMAIL]` | **Placeholder — NOT active** | `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `docs/release/github_security_setup.md` |
+| **Security vulnerabilities** | `shaikrameezshaik02@gmail.com` | `SECURITY.md`, `CONTRIBUTING.md`, `docs/release/github_security_setup.md` | **Applied locally** *(not yet pushed)* |
+| **Code of Conduct concerns** | `shaikrameezshaik02@gmail.com` | `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `docs/release/github_security_setup.md` | **Applied locally** *(not yet pushed)* |
 
-## Monitoring Requirement
-- Both designated email accounts **must be actively monitored** by the repository owner (check spam/junk filters regularly) once placed in public files.
-- **Proposed security response targets** in `SECURITY.md` (3–7 business days acknowledgment; 7–14 business days triage) are **draft commitments only** and require explicit owner confirmation before launch.
+## Monitoring & Response Reminders
+- **Same personal email** is intentionally used for both security and community conduct reports per owner instruction.
+- Monitor inbox and spam/junk filters regularly once pushed/public.
+- **Proposed security response targets** in `SECURITY.md` (3–7 business days acknowledgment; 7–14 business days triage) remain draft targets requiring explicit owner confirmation.
+- **GitHub Private Vulnerability Reporting** is **not yet enabled** (private repository plan limitation; available when switched to public).
 
-## How to Replace Placeholders Before Public Launch
-1. Search the repository for `[OWNER_SECURITY_EMAIL]` and `[OWNER_CONDUCT_EMAIL]` to locate every occurrence.
-2. Replace each placeholder with the owner's chosen, monitored project email address (consider role-based or dedicated alias addresses to reduce personal exposure).
-3. Remove the *"Placeholder — not yet active"* warning banners in `SECURITY.md` and `CODE_OF_CONDUCT.md` **only after** testing delivery to both inboxes and confirming GitHub Private Vulnerability Reporting status.
-4. Keep `LICENSE` (`Apache-2.0`) untouched when updating contact details.
-
-## Owner Sign-Off *(Complete Manually Only After Replacing)*
-- [ ] Security contact configured, tested, and actively monitored
+## Owner Sign-Off
+- [x] Personal copyright owner supplied and applied to `LICENSE` Appendix (`Copyright 2026-2027 Rameez Shaik`)
+- [x] Personal security contact email supplied and applied locally (`shaikrameezshaik02@gmail.com`)
+- [x] Personal Code of Conduct contact email supplied and applied locally (`shaikrameezshaik02@gmail.com`)
 - [ ] Security response targets in `SECURITY.md` confirmed or adjusted
-- [ ] Code of Conduct contact configured, tested, and actively monitored
-- [ ] GitHub Private Vulnerability Reporting enabled (see [github_security_setup.md](github_security_setup.md))
+- [ ] Inbox delivery tested and monitoring active
+- [ ] GitHub Private Vulnerability Reporting enabled once public (see [github_security_setup.md](github_security_setup.md))

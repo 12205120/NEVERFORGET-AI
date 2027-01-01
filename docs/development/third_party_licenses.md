@@ -6,9 +6,9 @@
 
 ## 1. Repository License Status & Selection Analysis
 
-- **Current root `LICENSE` file:** **None** (no `LICENSE*` or `NOTICE*` files exist in the repository).
-- **Existing copyright notices:** Project-owned original code, SVG assets, documentation, and Midnight Research Lab design tokens are held by the repository owner pending explicit licensing.
-- **No license has been created automatically.**
+- **Current root `LICENSE` file:** **Apache License 2.0 (`Apache-2.0`)**, `Copyright 2026-2027 Rameez Shaik` (official unmodified license terms; Appendix copyright line updated per owner instruction).
+- **Confirmed `v0.1.0-alpha` distribution model:** **`SOURCE-ONLY`** — no bundled `psycopg`/`psycopg-binary`, installers, containers, or binary dependency packages. Users install dependencies themselves from `pip` / `npm`.
+- **Source vs. binary redistribution:** Third-party packages retain their own licenses and are **not** relicensed under Apache-2.0. Future binary/container redistribution requires separate legal review of `LGPL-3.0-only` (`psycopg`/`psycopg-binary`), `MPL-2.0` (`certifi`/`lightningcss`), `OFL-1.1` (`@fontsource/*`), and multi-license `torch` obligations.
 
 ### Candidate License Comparison (for Owner Approval)
 

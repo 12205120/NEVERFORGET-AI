@@ -1,6 +1,6 @@
 # Security Policy
 
-> **Channel Status Notice:** Neither the private email placeholder below nor GitHub Private Vulnerability Reporting is **operational or enabled yet**. Replace `[OWNER_SECURITY_EMAIL]` with a real monitored address and enable GitHub Private Vulnerability Reporting **before** public launch.
+> **Channel Status Notice:** The private security email below (`shaikrameezshaik02@gmail.com`) has been designated by the project owner (**Rameez Shaik**). **GitHub Private Vulnerability Reporting is NOT enabled yet** (the repository is currently private). Proposed response targets below remain draft commitments pending final owner confirmation.
 
 ## Supported Versions
 
@@ -27,8 +27,8 @@ NEVERFORGET AI is designed for **trusted single-user local research environments
 
 **Do NOT disclose exploitable security vulnerabilities in public GitHub issues, pull requests, discussions, or social media before coordinating with the maintainer.**
 
-1. **Private Email Contact *(Placeholder — not yet active)*:**  
-   Send encrypted or concise plain-text reports to **`[OWNER_SECURITY_EMAIL]`** with subject prefix `[NEVERFORGET SECURITY]`.
+1. **Private Email Contact:**  
+   Send encrypted or concise plain-text reports to **`shaikrameezshaik02@gmail.com`** with subject prefix `[NEVERFORGET SECURITY]`.
 2. **GitHub Private Vulnerability Reporting *(Not yet enabled)*:**  
    Once the repository is created on GitHub and the owner enables **Private Vulnerability Reporting** (`Settings → Code security → Private vulnerability reporting`), reporters should use the repository's **Security → Advisories → Report a vulnerability** form. See [docs/release/github_security_setup.md](docs/release/github_security_setup.md).
 

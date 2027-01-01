@@ -2,7 +2,7 @@
 
 *Adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/) version 2.1.*
 
-> **Channel Status Notice:** The contact placeholder **`[OWNER_CONDUCT_EMAIL]`** below is **NOT an active email address** yet. The repository owner must replace it with a real, actively monitored email account **before** public launch.
+> **Contact Status:** The project owner (**Rameez Shaik**) has designated **`shaikrameezshaik02@gmail.com`** as the private Code of Conduct contact. Ensure reports are kept confidential and never posted in public issues.
 
 ## Our Pledge
 
@@ -41,14 +41,14 @@ This Code of Conduct applies within all project spaces, as well as when an indiv
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported privately to the project maintainer at:
 
-- **Private Conduct Contact *(Placeholder — not yet active)*:** **`[OWNER_CONDUCT_EMAIL]`**
+- **Private Conduct Contact:** **`shaikrameezshaik02@gmail.com`**
 
 Please include (as comfortable):
 1. Date, approximate time, and link/location of the incident (issue, PR, discussion, or other project space)
 2. Summary of the behavior or quote/screenshot (avoid sharing unnecessary third-party personal data)
 3. Whether there is an ongoing safety concern
 
-**Do NOT report private or sensitive Code of Conduct complaints in public GitHub issues or pull requests.** All reports will be reviewed confidentially once the owner's real contact channel is configured and monitored.
+**Do NOT report private or sensitive Code of Conduct complaints in public GitHub issues or pull requests.** All reports will be reviewed confidentially by the project maintainer (**Rameez Shaik**).
 
 ## Enforcement Guidelines
 

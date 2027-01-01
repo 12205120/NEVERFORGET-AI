@@ -15,12 +15,12 @@ This checklist separates **technical verification completed by engineering** fro
 
 ### Licensing & Ownership
 - [x] **License selection:** **Apache License 2.0** approved and applied locally (`LICENSE`, canonical SHA-256 verified; see [license_application_record.md](license_application_record.md)).
-- [ ] **Copyright holder & year:** Confirm exact legal/personal attribution for root `LICENSE`.
-- [ ] **Dependency compliance sign-off:** Confirm distribution model (source-only Git repo vs. bundled binaries/containers) regarding **`psycopg` / `psycopg-binary` (`LGPL-3.0-only`)** and `MPL-2.0` (`certifi`, `lightningcss`) / `OFL-1.1` (`@fontsource/*`).
+- [x] **Copyright holder & year:** Applied locally as `Copyright 2026-2027 Rameez Shaik` in `LICENSE` Appendix (official Apache-2.0 terms intact).
+- [x] **Dependency compliance sign-off (`v0.1.0-alpha`):** Owner confirmed **`SOURCE-ONLY`** distribution (no bundled `psycopg`/`psycopg-binary`, installers, or containers; users install via `pip`/`npm`; separate review required before any future binary redistribution).
 
 ### Security & Community Contacts
-- [ ] **Security reporting channel:** Replace `[OWNER_SECURITY_EMAIL]` in `SECURITY.md` / `CONTRIBUTING.md`, confirm response targets, and enable GitHub Private Vulnerability Reporting ([owner_contact_configuration.md](owner_contact_configuration.md), [github_security_setup.md](github_security_setup.md)).
-- [ ] **Code of Conduct contact:** Replace `[OWNER_CONDUCT_EMAIL]` in `CODE_OF_CONDUCT.md` / `CONTRIBUTING.md` with monitored email.
+- [x] **Security reporting channel (email):** Applied locally as `shaikrameezshaik02@gmail.com` in `SECURITY.md` / `CONTRIBUTING.md` (response targets & GitHub PVR still pending; [owner_contact_configuration.md](owner_contact_configuration.md), [github_security_setup.md](github_security_setup.md)).
+- [x] **Code of Conduct contact (email):** Applied locally as `shaikrameezshaik02@gmail.com` in `CODE_OF_CONDUCT.md` / `CONTRIBUTING.md`.
 - [ ] **Local path review:** Decide whether to scrub local Windows paths (`C:\Users\...` / `c:\Dell\...`) from the `23` historical Phase 3–4 docs before making the repo public.
 
 ### Infrastructure & Quality Sign-Off

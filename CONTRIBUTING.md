@@ -79,8 +79,8 @@ Use the channel that matches your request (consistent with the repository's `.gi
 | **Research methods & methodology** | [.github/ISSUE_TEMPLATE/research_methodology.yml](.github/ISSUE_TEMPLATE/research_methodology.yml) | Read [Research Contribution Guidelines](docs/development/research_contribution_guidelines.md) first (9 mandatory requirements for new algorithms) |
 | **Reproducible experiment results** | Research PR or [research_methodology.yml](.github/ISSUE_TEMPLATE/research_methodology.yml) | Provide exact benchmark ID, dataset version/checksum, seeds, replay budget $B$, hardware (`cpu`/GPU), optimizer policy (`fresh_optimizer_per_task`), metrics, and full negative/null findings — never commit raw private datasets or `.pt` weights |
 | **Documentation fixes** | [.github/ISSUE_TEMPLATE/documentation.yml](.github/ISSUE_TEMPLATE/documentation.yml) | Cite exact file path and misleading/outdated section |
-| **Security vulnerabilities** | **Private only** — see [SECURITY.md](SECURITY.md) (`[OWNER_SECURITY_EMAIL]` *(placeholder — not yet active)*) | **Never** post exploitable vulnerabilities publicly |
-| **Code of Conduct concerns** | **Private only** — see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) (`[OWNER_CONDUCT_EMAIL]` *(placeholder — not yet active)*) | **Never** post sensitive complaints in public issues |
+| **Security vulnerabilities** | **Private only** — see [SECURITY.md](SECURITY.md) (`shaikrameezshaik02@gmail.com`) | **Never** post exploitable vulnerabilities publicly |
+| **Code of Conduct concerns** | **Private only** — see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) (`shaikrameezshaik02@gmail.com`) | **Never** post sensitive complaints in public issues |
 
 ---
 
@@ -125,4 +125,4 @@ Use the channel that matches your request (consistent with the repository's `.gi
 
 ## Licensing
 
-Project-owned code and original materials in this repository are licensed under **Apache License 2.0 (`Apache-2.0`)** — see [LICENSE](LICENSE). Third-party dependencies, fonts, datasets, and external materials retain their own licenses; see [Final Dependency & Third-Party License Inventory](docs/release/final_dependency_license_inventory.md) and [Third-Party Licenses](docs/development/third_party_licenses.md).
+Project-owned code and original materials in this repository are licensed under **Apache License 2.0 (`Apache-2.0`)**, Copyright 2026-2027 Rameez Shaik — see [LICENSE](LICENSE). Third-party dependencies, fonts, datasets, and external materials retain their own licenses; see [Final Dependency & Third-Party License Inventory](docs/release/final_dependency_license_inventory.md) and [Third-Party Licenses](docs/development/third_party_licenses.md).

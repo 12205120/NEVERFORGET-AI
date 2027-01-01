@@ -348,4 +348,4 @@ Project-owned code and original materials in **NEVERFORGET AI** are licensed und
 
 Third-party dependencies, fonts, icons, datasets, models, and external research materials retain their own separate licenses and are **not** relicensed under Apache-2.0. Before redistributing binaries, containers, or third-party assets, review **[Final Dependency & Third-Party License Inventory](docs/release/final_dependency_license_inventory.md)** and **[Third-Party Licenses](docs/development/third_party_licenses.md)** (including flagged `LGPL-3.0-only` `psycopg`/`psycopg-binary`, `MPL-2.0` `certifi`/`lightningcss`, `OFL-1.1` `@fontsource/*`, and multi-license `torch` obligations).
 
-*Attribution status: The standard Apache-2.0 Appendix placeholder remains unmodified pending the project owner's legal copyright-holder notice.*
+*Copyright 2026-2027 Rameez Shaik. Licensed under the Apache License, Version 2.0.*

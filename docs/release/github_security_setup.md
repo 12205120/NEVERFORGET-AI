@@ -6,10 +6,10 @@
 1. Sign in to your GitHub account and create an empty repository (e.g., `neverforget-ai`, **Private** visibility recommended until setup and CI checks pass).
 2. Complete local `git init -b main`, review `git status` (confirm zero `.env`, `*.db`, `*.pt`, `storage/`, `node_modules/`, `dist/`, or `backend/.venv/` files), commit, and push only when ready.
 
-## 2. Replace Email Placeholders Before Public Visibility
+## 2. Verify Configured Contact Emails Before Public Visibility
 Before changing visibility to public:
-- Replace `[OWNER_SECURITY_EMAIL]` in [SECURITY.md](../../SECURITY.md) and [CONTRIBUTING.md](../../CONTRIBUTING.md) with your real monitored security email.
-- Replace `[OWNER_CONDUCT_EMAIL]` in [CODE_OF_CONDUCT.md](../../CODE_OF_CONDUCT.md) and [CONTRIBUTING.md](../../CONTRIBUTING.md) with your real monitored Code of Conduct email.
+- Confirm `shaikrameezshaik02@gmail.com` is actively monitored in [SECURITY.md](../../SECURITY.md), [CODE_OF_CONDUCT.md](../../CODE_OF_CONDUCT.md), and [CONTRIBUTING.md](../../CONTRIBUTING.md).
+- Confirm draft response targets in [SECURITY.md](../../SECURITY.md).
 - See [owner_contact_configuration.md](owner_contact_configuration.md).
 
 ## 3. Enable Private Vulnerability Reporting *(If Available on Repository Plan)*
@@ -39,4 +39,4 @@ Before changing visibility to public:
 - **Never** copy raw exploit payloads, private datasets, `.env` values, or personal emails into public issues, PR comments, or commit messages.
 - Draft security patches on GitHub's **temporary private fork** inside a Security Advisory rather than on a public branch.
 - Coordinate disclosure timing privately before merging public fixes or publishing advisories.
-- Confirm both `[OWNER_SECURITY_EMAIL]` and `[OWNER_CONDUCT_EMAIL]` inbox filters do not discard reports to spam.
+- Confirm inbox filters for `shaikrameezshaik02@gmail.com` do not discard security or conduct reports to spam.

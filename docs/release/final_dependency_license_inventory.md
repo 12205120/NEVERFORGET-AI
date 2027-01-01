@@ -14,6 +14,12 @@
   - **`torch` `2.16.0+cpu` (direct Python):** Multi-license (`Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib`).
 - **GPL-only / AGPL / UNLICENSED / UNKNOWN:** **`0`** detected in either ecosystem.
 
+## Owner-Confirmed Distribution Model (`v0.1.0-alpha`)
+- **Distribution model:** **`SOURCE-ONLY`** (confirmed by project owner **Rameez Shaik** on 2027-01-01).
+- **No bundled dependencies:** This release distributes **no** bundled `psycopg`/`psycopg-binary` wheels, installers, Docker/container images, or binary dependency packages.
+- **User installation:** Users install Python and frontend dependencies directly from upstream registries (`pip` / `npm`) under each package's own license.
+- **Future binary redistribution (separate review required):** Any future release that ships containers, installers, or bundled dependency binaries must undergo a dedicated compliance review covering **`LGPL-3.0-only`** (`psycopg`/`psycopg-binary`), **`MPL-2.0`** (`certifi`, `lightningcss`), **`OFL-1.1`** (`@fontsource/*`), and composite multi-license **`torch`** notices/relinking rules.
+
 ## Why `psycopg` Is Installed & Distribution Details
 - Declared in `backend/requirements.txt` as `psycopg[binary]>=3.2.0,<4.0.0` (standard PostgreSQL 3 driver for SQLAlchemy 2.0).
 - **Not silently replaced:** replacing `psycopg` would require modifying the documented PostgreSQL backend stack. Note: `psycopg[binary]` wheels include prebuilt libpq; if strict LGPL avoidance is ever needed for binary redistribution, evaluate upstream pure-source/system `libpq` packaging with legal counsel.

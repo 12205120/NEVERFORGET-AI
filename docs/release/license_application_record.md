@@ -31,10 +31,8 @@
 - Application code / tests / `psycopg` setup untouched: **PASS**
 
 ## 5. Copyright Attribution Status
-- **Status:** **Pending owner decision.**
-- No personal legal name, company name, organization, or unsupported copyright year was inserted into `LICENSE` or source headers.
-- Git config username/email were **not** assumed to represent the legal copyright owner.
-- **Owner Action:** Before public release or external package distribution, decide the exact legal copyright-holder attribution notice (e.g., for source-file headers or a separate attribution statement without altering the official `LICENSE` terms).
+- **Status:** **Updated locally on 2027-01-01 per explicit owner instruction.**
+- Applied **`Copyright 2026-2027 Rameez Shaik`** strictly to the Appendix notice line (`LICENSE:190`), replacing the template placeholder `Copyright [yyyy] [name of copyright owner]`. All official Apache-2.0 license terms remain completely unmodified.
 
 ## 6. `NOTICE` Decision & Reasoning
 - **Decision:** **No `NOTICE` file created.**
