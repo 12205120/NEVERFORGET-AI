@@ -80,6 +80,11 @@ class Settings(BaseSettings):
         cleaned = value.strip()
         if not cleaned:
             raise ValueError("DATABASE_URL cannot be empty.")
+        # Normalize standard managed-PostgreSQL URLs (Render, Railway, etc.) to psycopg 3.
+        if cleaned.startswith("postgres://"):
+            cleaned = f"postgresql+psycopg://{cleaned[len('postgres://'):]}"
+        elif cleaned.startswith("postgresql://"):
+            cleaned = f"postgresql+psycopg://{cleaned[len('postgresql://'):]}"
         return cleaned
 
     @property

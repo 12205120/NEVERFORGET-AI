@@ -1,0 +1,38 @@
+# Render Blueprint for NEVERFORGET AI FastAPI backend + managed PostgreSQL.
+# Note on Render free tier: web services spin down after inactivity, local disk
+# is ephemeral (uploaded datasets and .pt checkpoints reset on redeploy/restart),
+# and 512 MB RAM can be tight once PyTorch is imported.
+databases:
+  - name: neverforget-ai-db
+    databaseName: neverforget_ai
+    user: neverforget_user
+    plan: free
+
+services:
+  - type: web
+    name: neverforget-ai-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: >-
+      pip install --upgrade pip &&
+      pip install -r requirements.txt &&
+      pip install "torch>=2.9.0,<3.0.0" --index-url https://download.pytorch.org/whl/cpu &&
+      pip install -r requirements-ml.txt
+    startCommand: alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: APP_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: MAX_CONCURRENT_RUNS
+        value: "1"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: neverforget-ai-db
+          property: connectionString
+      - key: CORS_ORIGINS
+        sync: false
