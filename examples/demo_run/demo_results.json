@@ -1,0 +1,226 @@
+{
+  "data_provenance": "SYNTHETIC_DEMO",
+  "generated_at_utc": "2026-12-30T08:06:10.196871+00:00",
+  "environment": {
+    "python_version": "3.14.2",
+    "torch_version": "2.16.0+cpu",
+    "cuda_available": false
+  },
+  "config": {
+    "data_provenance": "SYNTHETIC_DEMO",
+    "benchmark_id": "synthetic_domain_il_heterogeneous_3task",
+    "task_ids": [
+      "het_t0",
+      "het_t1",
+      "het_t2"
+    ],
+    "seed": 42,
+    "deterministic": true,
+    "model_id": "simple_mlp",
+    "model_hyperparameters": {
+      "hidden_dims": [
+        32,
+        16
+      ]
+    },
+    "optimizer_policy": "fresh_optimizer_per_task",
+    "optimizer": "adam",
+    "learning_rate": 0.015,
+    "batch_size": 16,
+    "epochs_per_task": 10,
+    "replay_budget": 30,
+    "device": "cpu",
+    "exported_csvs": [
+      "examples/demo_run/datasets/demo_het_t0.csv",
+      "examples/demo_run/datasets/demo_het_t1.csv",
+      "examples/demo_run/datasets/demo_het_t2.csv"
+    ]
+  },
+  "total_wall_time_s": 2.5585,
+  "results": [
+    {
+      "label": "naive_finetuning",
+      "algorithm_id": "naive_finetuning",
+      "seed": 42,
+      "average_accuracy": 0.5083,
+      "forgetting": 0.6625,
+      "backward_transfer": -0.6625,
+      "stored_samples": 0,
+      "memory_capacity": null,
+      "extra_state_bytes": 0,
+      "per_task_counts": null,
+      "wall_time_s": 0.5689,
+      "evaluation_matrix": [
+        [
+          0.975,
+          null,
+          null
+        ],
+        [
+          0.625,
+          0.975,
+          null
+        ],
+        [
+          0.025,
+          0.6,
+          0.9
+        ]
+      ]
+    },
+    {
+      "label": "er_uniform",
+      "algorithm_id": "experience_replay",
+      "seed": 42,
+      "average_accuracy": 0.7417,
+      "forgetting": 0.3,
+      "backward_transfer": -0.3,
+      "stored_samples": 30,
+      "memory_capacity": 30,
+      "extra_state_bytes": 2640,
+      "per_task_counts": null,
+      "wall_time_s": 0.3081,
+      "evaluation_matrix": [
+        [
+          0.975,
+          null,
+          null
+        ],
+        [
+          0.875,
+          0.95,
+          null
+        ],
+        [
+          0.625,
+          0.7,
+          0.9
+        ]
+      ]
+    },
+    {
+      "label": "er_reservoir",
+      "algorithm_id": "experience_replay",
+      "seed": 42,
+      "average_accuracy": 0.7417,
+      "forgetting": 0.3,
+      "backward_transfer": -0.3,
+      "stored_samples": 30,
+      "memory_capacity": 30,
+      "extra_state_bytes": 2640,
+      "per_task_counts": null,
+      "wall_time_s": 0.363,
+      "evaluation_matrix": [
+        [
+          0.975,
+          null,
+          null
+        ],
+        [
+          0.9,
+          0.95,
+          null
+        ],
+        [
+          0.5,
+          0.825,
+          0.9
+        ]
+      ]
+    },
+    {
+      "label": "ewc_separate",
+      "algorithm_id": "ewc",
+      "seed": 42,
+      "average_accuracy": 0.4917,
+      "forgetting": 0.6875,
+      "backward_transfer": -0.6875,
+      "stored_samples": 0,
+      "memory_capacity": null,
+      "extra_state_bytes": 17328,
+      "per_task_counts": null,
+      "wall_time_s": 0.6141,
+      "evaluation_matrix": [
+        [
+          0.975,
+          null,
+          null
+        ],
+        [
+          0.675,
+          0.975,
+          null
+        ],
+        [
+          0.025,
+          0.55,
+          0.9
+        ]
+      ]
+    },
+    {
+      "label": "lwf_shared",
+      "algorithm_id": "learning_without_forgetting",
+      "seed": 42,
+      "average_accuracy": 0.6333,
+      "forgetting": -0.05,
+      "backward_transfer": 0.05,
+      "stored_samples": 0,
+      "memory_capacity": null,
+      "extra_state_bytes": 2888,
+      "per_task_counts": null,
+      "wall_time_s": 0.3757,
+      "evaluation_matrix": [
+        [
+          0.975,
+          null,
+          null
+        ],
+        [
+          0.975,
+          0.6,
+          null
+        ],
+        [
+          0.95,
+          0.725,
+          0.225
+        ]
+      ]
+    },
+    {
+      "label": "raama_experimental",
+      "algorithm_id": "risk_aware_adaptive_memory",
+      "seed": 42,
+      "average_accuracy": 0.75,
+      "forgetting": 0.3,
+      "backward_transfer": -0.3,
+      "stored_samples": 29,
+      "memory_capacity": 30,
+      "extra_state_bytes": 2552,
+      "per_task_counts": {
+        "het_t0": 17,
+        "het_t1": 9,
+        "het_t2": 3
+      },
+      "wall_time_s": 0.3273,
+      "evaluation_matrix": [
+        [
+          0.975,
+          null,
+          null
+        ],
+        [
+          0.875,
+          0.95,
+          null
+        ],
+        [
+          0.675,
+          0.65,
+          0.925
+        ]
+      ]
+    }
+  ]
+}

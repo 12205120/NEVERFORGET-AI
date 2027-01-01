@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-30T07:49:05.094788+00:00",
+  "pending_count": 2,
+  "pending_figures": [
+    {
+      "figure_id": "fig3_average_accuracy_across_tasks",
+      "title": "Average Accuracy Across Sequential Tasks (A_0 .. A_T)",
+      "reason": "phase39_report.json stores final-stage A_2 summary metrics only; intermediate per-stage accuracy matrices (A_0, A_1) are not present in the saved JSON.",
+      "required_experiment": "Re-run Study A via SequentialBaselineExecutionAdapter (or export stage-wise accuracy matrices R[stage][task] per seed) on synthetic and real T>=5 benchmarks.",
+      "output_metadata_path": null
+    },
+    {
+      "figure_id": "fig9_risk_and_allocation_behavior",
+      "title": "Forgetting-Risk Proxy & Allocation Trajectory Across Tasks",
+      "reason": "phase39_report.json stores aggregate causal validation stats (Spearman rho, Pearson r, top-1 hit rate) only; raw per-task risk scores and per-stage quota arrays were not persisted inside the report JSON.",
+      "required_experiment": "Persist per-seed (stage_s, task_id, estimated_risk, subsequent_forgetting, target_quota, actual_occupancy) arrays alongside real T>=5 runs.",
+      "output_metadata_path": null
+    }
+  ]
+}

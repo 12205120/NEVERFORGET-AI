@@ -1,0 +1,43 @@
+{
+  "figure_id": "fig5_memory_budget_sensitivity",
+  "title": "Memory-Budget Sensitivity & Eviction Fill Ratio (Study B)",
+  "status": "generated",
+  "data_provenance": "MEASURED_VALIDATION_DATA",
+  "source_experiment_ids": [
+    "phase39_validation_v1"
+  ],
+  "dataset_and_version": "synthetic_domain_il_heterogeneous_3task (v1, synthetic_deterministic_numpy)",
+  "algorithms": [
+    "er_uniform",
+    "er_reservoir",
+    "raama_risk"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "evaluation_metric": "A_2, F_2, samples_stored_mean / budget",
+  "aggregation_method": "Mean across n=5 independent seeds; 95% Student-t CI on A_2",
+  "statistical_methodology": "Descriptive only (n=5); lines connect adjacent measured budgets purely as visual guides \u2014 NO interpolated budgets reported.",
+  "generation_timestamp": "2026-12-30T07:49:01.492861+00:00",
+  "software_versions": {
+    "python": "3.14.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "torch": "2.16.0+cpu",
+    "neverforget_engine": "0.8.0"
+  },
+  "output_files": {
+    "pdf": "fig5_memory_budget_sensitivity.pdf",
+    "svg": "fig5_memory_budget_sensitivity.svg",
+    "png": "fig5_memory_budget_sensitivity.png",
+    "csv": "fig5_memory_budget_sensitivity_data.csv"
+  },
+  "notes": [
+    "RAAMA fill stays strictly < 1.0 at all budgets due to irreversible eviction under no-hidden-pool enforcement."
+  ]
+}

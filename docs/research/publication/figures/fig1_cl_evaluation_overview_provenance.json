@@ -1,0 +1,36 @@
+{
+  "figure_id": "fig1_cl_evaluation_overview",
+  "title": "Continual Learning Sequential Evaluation Overview (Conceptual)",
+  "status": "conceptual",
+  "data_provenance": "CONCEPTUAL_DIAGRAM",
+  "source_experiment_ids": [],
+  "dataset_and_version": "N/A (conceptual diagram)",
+  "algorithms": [
+    "naive_finetuning",
+    "experience_replay",
+    "ewc",
+    "learning_without_forgetting",
+    "risk_aware_adaptive_memory"
+  ],
+  "seeds": [],
+  "evaluation_metric": "Conceptual protocol schematic",
+  "aggregation_method": "N/A",
+  "statistical_methodology": "Illustrates paired-seed evaluation & Holm-Bonferroni pipeline.",
+  "generation_timestamp": "2026-12-30T07:48:58.123139+00:00",
+  "software_versions": {
+    "python": "3.14.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "torch": "2.16.0+cpu",
+    "neverforget_engine": "0.8.0"
+  },
+  "output_files": {
+    "pdf": "fig1_cl_evaluation_overview.pdf",
+    "svg": "fig1_cl_evaluation_overview.svg",
+    "png": "fig1_cl_evaluation_overview.png"
+  },
+  "notes": [
+    "Conceptual architecture diagram \u2014 contains zero measured experimental numbers."
+  ]
+}

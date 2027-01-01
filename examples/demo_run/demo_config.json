@@ -1,0 +1,30 @@
+{
+  "data_provenance": "SYNTHETIC_DEMO",
+  "benchmark_id": "synthetic_domain_il_heterogeneous_3task",
+  "task_ids": [
+    "het_t0",
+    "het_t1",
+    "het_t2"
+  ],
+  "seed": 42,
+  "deterministic": true,
+  "model_id": "simple_mlp",
+  "model_hyperparameters": {
+    "hidden_dims": [
+      32,
+      16
+    ]
+  },
+  "optimizer_policy": "fresh_optimizer_per_task",
+  "optimizer": "adam",
+  "learning_rate": 0.015,
+  "batch_size": 16,
+  "epochs_per_task": 10,
+  "replay_budget": 30,
+  "device": "cpu",
+  "exported_csvs": [
+    "examples/demo_run/datasets/demo_het_t0.csv",
+    "examples/demo_run/datasets/demo_het_t1.csv",
+    "examples/demo_run/datasets/demo_het_t2.csv"
+  ]
+}

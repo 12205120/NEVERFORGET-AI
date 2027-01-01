@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Controlled 6-way comparison on synthetic\_domain\_il\_heterogeneous\_3task (CPU-only torch 2.16.0+cpu, n=8 paired seeds). Higher A2/Ret. Best is better; lower F2/Extra B/Wall (s) is better.}
+\label{tab:algorithm\_comparison}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Method & n & A2 Mean & A2 SD & A2 Median & 95\% CI & F2 Mean & BWT2 Mean & Ret. Best & Avg Fill & Extra B & Wall (s) \\
+\midrule
+naive\_finetuning & 8 & 0.5583 & 0.0330 & 0.5625 & [0.5307, 0.5860] & 0.6031 & -0.6031 & 0.3674 & 0.00 & 0 & 0.4512 \\
+er\_uniform\_30 & 8 & 0.7052 & 0.0458 & 0.7000 & [0.6669, 0.7435] & 0.3297 & -0.3297 & 0.6518 & 30.00 & 2640 & 0.4043 \\
+er\_reservoir\_30 & 8 & 0.7052 & 0.0411 & 0.7125 & [0.6709, 0.7395] & 0.3297 & -0.3297 & 0.6515 & 30.00 & 2640 & 0.4818 \\
+ewc\_sep\_100 & 8 & 0.5740 & 0.0561 & 0.5917 & [0.5271, 0.6208] & 0.5703 & -0.5703 & 0.4026 & 0.00 & 17328 & 0.6081 \\
+lwf\_T2\_a0.5 & 8 & 0.6625 & 0.0622 & 0.6708 & [0.6105, 0.7145] & 0.3375 & -0.3375 & 0.6485 & 0.00 & 2888 & 0.4760 \\
+raama\_risk\_30 & 8 & 0.6833 & 0.0882 & 0.7042 & [0.6096, 0.7571] & 0.3609 & -0.3609 & 0.6161 & 27.88 & 2640 & 0.3851 \\
+\bottomrule
+\end{tabular}
+\end{table}

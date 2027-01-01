@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Verified configuration of the synthetic benchmark executed in phase39\_validation\_v1. Real-world benchmarks are pending.}
+\label{tab:dataset\_characteristics}
+\begin{tabular}{lr}
+\toprule
+Property & Value \\
+\midrule
+Benchmark ID & synthetic\_domain\_il\_heterogeneous\_3task \\
+Scenario & domain\_incremental \\
+Task Type & classification \\
+Primary Metric (Direction) & accuracy (higher\_is\_better) \\
+Input Dim / Output Dim & 4 / 2 \\
+Task Names & het\_t0, het\_t1, het\_t2 \\
+Data Source & synthetic\_deterministic\_numpy \\
+External Downloads & false \\
+Default Model & simple\_mlp \{'hidden\_dims': [32, 16]\} \\
+Default Schedule & epochs=10, batch=16, lr=0.015 \\
+\bottomrule
+\end{tabular}
+\end{table}

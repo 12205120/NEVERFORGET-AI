@@ -1,0 +1,49 @@
+{
+  "figure_id": "fig8_computational_overhead",
+  "title": "Computational and Memory Overhead (Study F)",
+  "status": "generated",
+  "data_provenance": "MEASURED_VALIDATION_DATA",
+  "source_experiment_ids": [
+    "phase39_validation_v1"
+  ],
+  "dataset_and_version": "synthetic_domain_il_heterogeneous_3task (v1, synthetic_deterministic_numpy)",
+  "algorithms": [
+    "er_uniform_30",
+    "er_reservoir_30",
+    "raama_risk_30",
+    "lwf_T2_a0.5",
+    "ewc_sep_100",
+    "naive_finetuning"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "evaluation_metric": "train_s, eval_s, probe_s, rebalance_s, extra_bytes, tracemalloc peak",
+  "aggregation_method": "Mean wall/component times across n=8 seeds; tracemalloc peak on seed 42 only",
+  "statistical_methodology": "Descriptive resource accounting; non-replay bytes (EWC Fisher, LwF teacher) shown alongside replay buffer bytes.",
+  "generation_timestamp": "2026-12-30T07:49:04.162593+00:00",
+  "software_versions": {
+    "python": "3.14.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "torch": "2.16.0+cpu",
+    "neverforget_engine": "0.8.0"
+  },
+  "output_files": {
+    "pdf": "fig8_computational_overhead.pdf",
+    "svg": "fig8_computational_overhead.svg",
+    "png": "fig8_computational_overhead.png",
+    "csv": "fig8_computational_overhead_data.csv"
+  },
+  "notes": [
+    "Note: small synthetic R^4 timings include CPU scheduling variance; RAAMA also trained on fewer replay samples on 3 evicted seeds."
+  ]
+}

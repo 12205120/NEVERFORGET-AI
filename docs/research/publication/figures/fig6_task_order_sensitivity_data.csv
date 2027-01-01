@@ -1,0 +1,5 @@
+order_id,task_order,uniform_A_mean,raama_A_mean,uniform_F_mean,raama_F_mean,delta_A_raama_minus_uniform
+original,het_t0 -> het_t1 -> het_t2,0.728333,0.726667,0.3025,0.305,-0.001666
+reversed,het_t2 -> het_t1 -> het_t0,0.705,0.706667,0.34,0.325,0.001667
+perm_2,het_t2 -> het_t0 -> het_t1,0.708333,0.701667,0.3125,0.315,-0.006666
+perm_3,het_t1 -> het_t2 -> het_t0,0.683334,0.68,0.3775,0.405,-0.003334

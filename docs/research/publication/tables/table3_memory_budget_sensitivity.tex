@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{No interpolation between measured budgets B in \{12, 24, 48, 72\}. Fill Ratio = mean stored samples / B.}
+\label{tab:memory\_budget\_sensitivity}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Algorithm & Budget B & n & A2 Mean & A2 SD & F2 Mean & BWT2 Mean & Ret. Best & Avg Stored & Fill Ratio & Extra B \\
+\midrule
+er\_uniform & 12 & 5 & 0.7033 & 0.0502 & 0.3700 & -0.3700 & 0.6166 & 12.00 & 1.000 & 1056 \\
+er\_reservoir & 12 & 5 & 0.6850 & 0.0379 & 0.3700 & -0.3700 & 0.6214 & 12.00 & 1.000 & 1056 \\
+raama\_risk & 12 & 5 & 0.6883 & 0.0366 & 0.3850 & -0.3850 & 0.5998 & 10.40 & 0.867 & 704 \\
+er\_uniform & 24 & 5 & 0.6817 & 0.0149 & 0.3925 & -0.3925 & 0.5957 & 24.00 & 1.000 & 2112 \\
+er\_reservoir & 24 & 5 & 0.7283 & 0.0361 & 0.3100 & -0.3100 & 0.6804 & 24.00 & 1.000 & 2112 \\
+raama\_risk & 24 & 5 & 0.7150 & 0.0246 & 0.3425 & -0.3425 & 0.6453 & 21.80 & 0.908 & 1936 \\
+er\_uniform & 48 & 5 & 0.7300 & 0.0173 & 0.3125 & -0.3125 & 0.6742 & 48.00 & 1.000 & 4224 \\
+er\_reservoir & 48 & 5 & 0.7100 & 0.0181 & 0.3350 & -0.3350 & 0.6530 & 48.00 & 1.000 & 4224 \\
+raama\_risk & 48 & 5 & 0.7450 & 0.0126 & 0.2750 & -0.2750 & 0.7113 & 43.20 & 0.900 & 3960 \\
+er\_uniform & 72 & 5 & 0.7317 & 0.0491 & 0.2900 & -0.2900 & 0.7045 & 72.00 & 1.000 & 6336 \\
+er\_reservoir & 72 & 5 & 0.7267 & 0.0109 & 0.3025 & -0.3025 & 0.6902 & 72.00 & 1.000 & 6336 \\
+raama\_risk & 72 & 5 & 0.7433 & 0.0365 & 0.2600 & -0.2600 & 0.7333 & 68.80 & 0.956 & 5720 \\
+\bottomrule
+\end{tabular}
+\end{table}

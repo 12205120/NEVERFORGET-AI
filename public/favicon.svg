@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="7" fill="#101729" stroke="#29334A" stroke-width="1"/>
+  <!-- Outer persistent memory ring (broken subtly to suggest continual intake) -->
+  <path d="M16 5.5A10.5 10.5 0 1 1 7.2 21.6" stroke="#9275FF" stroke-width="1.75" stroke-linecap="round"/>
+  <path d="M6.4 12.1A10.5 10.5 0 0 1 12.3 6.2" stroke="#45D5D0" stroke-width="1.75" stroke-linecap="round"/>
+  <!-- Internal geometric N / neural bridge nodes -->
+  <path d="M11.5 21V11L20.5 21V11" stroke="#F4F5FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="11.5" cy="11" r="1.6" fill="#45D5D0"/>
+  <circle cx="20.5" cy="21" r="1.6" fill="#9275FF"/>
+</svg>

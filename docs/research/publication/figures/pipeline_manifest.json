@@ -1,0 +1,130 @@
+{
+  "source_report": "C:\\Users\\DELL\\.gemini\\antigravity\\brain\\8c6032ea-b81d-4d52-a3d3-c134248ad052\\scratch\\phase39_report.json",
+  "suite_id": "phase39_validation_v1",
+  "data_provenance": "MEASURED_VALIDATION_DATA",
+  "generated_figures": [
+    {
+      "figure_id": "fig1_cl_evaluation_overview",
+      "status": "conceptual",
+      "files": {
+        "pdf": "fig1_cl_evaluation_overview.pdf",
+        "svg": "fig1_cl_evaluation_overview.svg",
+        "png": "fig1_cl_evaluation_overview.png",
+        "provenance": "fig1_cl_evaluation_overview_provenance.json"
+      }
+    },
+    {
+      "figure_id": "fig2_raama_architecture",
+      "status": "conceptual",
+      "files": {
+        "pdf": "fig2_raama_architecture.pdf",
+        "svg": "fig2_raama_architecture.svg",
+        "png": "fig2_raama_architecture.png",
+        "provenance": "fig2_raama_architecture_provenance.json"
+      }
+    },
+    {
+      "figure_id": "fig4_forgetting_retention_comparison",
+      "status": "generated",
+      "files": {
+        "pdf": "fig4_forgetting_retention_comparison.pdf",
+        "svg": "fig4_forgetting_retention_comparison.svg",
+        "png": "fig4_forgetting_retention_comparison.png",
+        "csv": "fig4_forgetting_retention_comparison_data.csv",
+        "provenance": "fig4_forgetting_retention_comparison_provenance.json"
+      }
+    },
+    {
+      "figure_id": "fig5_memory_budget_sensitivity",
+      "status": "generated",
+      "files": {
+        "pdf": "fig5_memory_budget_sensitivity.pdf",
+        "svg": "fig5_memory_budget_sensitivity.svg",
+        "png": "fig5_memory_budget_sensitivity.png",
+        "csv": "fig5_memory_budget_sensitivity_data.csv",
+        "provenance": "fig5_memory_budget_sensitivity_provenance.json"
+      }
+    },
+    {
+      "figure_id": "fig6_task_order_sensitivity",
+      "status": "generated",
+      "files": {
+        "pdf": "fig6_task_order_sensitivity.pdf",
+        "svg": "fig6_task_order_sensitivity.svg",
+        "png": "fig6_task_order_sensitivity.png",
+        "csv": "fig6_task_order_sensitivity_data.csv",
+        "provenance": "fig6_task_order_sensitivity_provenance.json"
+      }
+    },
+    {
+      "figure_id": "fig7_raama_ablation_analysis",
+      "status": "generated",
+      "files": {
+        "pdf": "fig7_raama_ablation_analysis.pdf",
+        "svg": "fig7_raama_ablation_analysis.svg",
+        "png": "fig7_raama_ablation_analysis.png",
+        "csv": "fig7_raama_ablation_analysis_data.csv",
+        "provenance": "fig7_raama_ablation_analysis_provenance.json"
+      }
+    },
+    {
+      "figure_id": "fig8_computational_overhead",
+      "status": "generated",
+      "files": {
+        "pdf": "fig8_computational_overhead.pdf",
+        "svg": "fig8_computational_overhead.svg",
+        "png": "fig8_computational_overhead.png",
+        "csv": "fig8_computational_overhead_data.csv",
+        "provenance": "fig8_computational_overhead_provenance.json"
+      }
+    }
+  ],
+  "pending_figures": [
+    {
+      "figure_id": "fig3_average_accuracy_across_tasks",
+      "title": "Average Accuracy Across Sequential Tasks (A_0 .. A_T)",
+      "reason": "phase39_report.json stores final-stage A_2 summary metrics only; intermediate per-stage accuracy matrices (A_0, A_1) are not present in the saved JSON.",
+      "required_experiment": "Re-run Study A via SequentialBaselineExecutionAdapter (or export stage-wise accuracy matrices R[stage][task] per seed) on synthetic and real T>=5 benchmarks.",
+      "output_metadata_path": null
+    },
+    {
+      "figure_id": "fig9_risk_and_allocation_behavior",
+      "title": "Forgetting-Risk Proxy & Allocation Trajectory Across Tasks",
+      "reason": "phase39_report.json stores aggregate causal validation stats (Spearman rho, Pearson r, top-1 hit rate) only; raw per-task risk scores and per-stage quota arrays were not persisted inside the report JSON.",
+      "required_experiment": "Persist per-seed (stage_s, task_id, estimated_risk, subsequent_forgetting, target_quota, actual_occupancy) arrays alongside real T>=5 runs.",
+      "output_metadata_path": null
+    }
+  ],
+  "generated_tables": {
+    "table1_algorithm_comparison": {
+      "md": "table1_algorithm_comparison.md",
+      "tex": "table1_algorithm_comparison.tex",
+      "csv": "table1_algorithm_comparison.csv"
+    },
+    "table2_dataset_characteristics": {
+      "md": "table2_dataset_characteristics.md",
+      "tex": "table2_dataset_characteristics.tex",
+      "csv": "table2_dataset_characteristics.csv"
+    },
+    "table3_memory_budget_sensitivity": {
+      "md": "table3_memory_budget_sensitivity.md",
+      "tex": "table3_memory_budget_sensitivity.tex",
+      "csv": "table3_memory_budget_sensitivity.csv"
+    },
+    "table4_ablation_results": {
+      "md": "table4_ablation_results.md",
+      "tex": "table4_ablation_results.tex",
+      "csv": "table4_ablation_results.csv"
+    },
+    "table5_computational_overhead": {
+      "md": "table5_computational_overhead.md",
+      "tex": "table5_computational_overhead.tex",
+      "csv": "table5_computational_overhead.csv"
+    },
+    "table6_statistical_comparisons": {
+      "md": "table6_statistical_comparisons.md",
+      "tex": "table6_statistical_comparisons.tex",
+      "csv": "table6_statistical_comparisons.csv"
+    }
+  }
+}

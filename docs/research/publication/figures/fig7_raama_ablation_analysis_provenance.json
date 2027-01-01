@@ -1,0 +1,52 @@
+{
+  "figure_id": "fig7_raama_ablation_analysis",
+  "title": "Single-Factor RAAMA Ablations (Study D)",
+  "status": "generated",
+  "data_provenance": "MEASURED_VALIDATION_DATA",
+  "source_experiment_ids": [
+    "phase39_validation_v1"
+  ],
+  "dataset_and_version": "synthetic_domain_il_heterogeneous_3task (v1, synthetic_deterministic_numpy)",
+  "algorithms": [
+    "uniform_control",
+    "no_risk_estimation",
+    "full_raama",
+    "beta_0.0_no_smooth",
+    "beta_0.8_heavy_smooth",
+    "task_age_enabled",
+    "sensitivity_0.5",
+    "min_quota_0",
+    "min_quota_6",
+    "sensitivity_2.0",
+    "update_freq_2",
+    "no_rebalancing"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "evaluation_metric": "A_2, F_2, samples_stored_mean",
+  "aggregation_method": "Mean across n=5 independent seeds; 95% Student-t CI on A_2",
+  "statistical_methodology": "Descriptive only (n=5). Rows update_freq_2 and no_rebalancing are explicitly hatched and tagged [C1!] due to raama.py L401-L421 bug.",
+  "generation_timestamp": "2026-12-30T07:49:03.061678+00:00",
+  "software_versions": {
+    "python": "3.14.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "torch": "2.16.0+cpu",
+    "neverforget_engine": "0.8.0"
+  },
+  "output_files": {
+    "pdf": "fig7_raama_ablation_analysis.pdf",
+    "svg": "fig7_raama_ablation_analysis.svg",
+    "png": "fig7_raama_ablation_analysis.png",
+    "csv": "fig7_raama_ablation_analysis_data.csv"
+  },
+  "notes": [
+    "Note x-axis panel A starts at 0.55 for CI readability; zero-based full scale is available in fig4."
+  ]
+}

@@ -1,0 +1,313 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@theme inline {
+  --color-bg-base: var(--nf-bg-base);
+  --color-bg-canvas: var(--nf-bg-canvas);
+  --color-bg-sidebar: var(--nf-bg-sidebar);
+  --color-bg-surface: var(--nf-bg-surface);
+  --color-bg-elevated: var(--nf-bg-elevated);
+  --color-bg-hover: var(--nf-bg-hover);
+  --color-bg-active: var(--nf-bg-active);
+
+  --color-border-subtle: var(--nf-border-subtle);
+  --color-border-muted: var(--nf-border-muted);
+  --color-border-strong: var(--nf-border-strong);
+
+  --color-accent-violet: var(--nf-accent-violet);
+  --color-accent-violet-hover: var(--nf-accent-violet-hover);
+  --color-accent-violet-soft: var(--nf-accent-violet-soft);
+  --color-accent-violet-border: var(--nf-accent-violet-border);
+
+  --color-accent-cyan: var(--nf-accent-cyan);
+  --color-accent-cyan-hover: var(--nf-accent-cyan-hover);
+  --color-accent-cyan-soft: var(--nf-accent-cyan-soft);
+  --color-accent-cyan-border: var(--nf-accent-cyan-border);
+
+  --color-text-primary: var(--nf-text-primary);
+  --color-text-secondary: var(--nf-text-secondary);
+  --color-text-muted: var(--nf-text-muted);
+  --color-text-inverse: var(--nf-text-inverse);
+
+  --color-status-success: var(--nf-status-success);
+  --color-status-success-soft: var(--nf-status-success-soft);
+  --color-status-success-border: var(--nf-status-success-border);
+
+  --color-status-warning: var(--nf-status-warning);
+  --color-status-warning-soft: var(--nf-status-warning-soft);
+  --color-status-warning-border: var(--nf-status-warning-border);
+
+  --color-status-error: var(--nf-status-error);
+  --color-status-error-soft: var(--nf-status-error-soft);
+  --color-status-error-border: var(--nf-status-error-border);
+
+  --font-sans: var(--nf-font-sans);
+  --font-mono: var(--nf-font-mono);
+
+  --radius-xs: var(--nf-radius-xs);
+  --radius-sm: var(--nf-radius-sm);
+  --radius-md: var(--nf-radius-md);
+  --radius-lg: var(--nf-radius-lg);
+  --radius-xl: var(--nf-radius-xl);
+
+  --shadow-sm: var(--nf-shadow-sm);
+  --shadow-md: var(--nf-shadow-md);
+  --shadow-lg: var(--nf-shadow-lg);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: var(--nf-bg-base);
+    color: var(--nf-text-primary);
+    font-family: var(--nf-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--nf-bg-base);
+    color: var(--nf-text-primary);
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  *,
+  *::before,
+  *::after {
+    border-color: var(--nf-border-subtle);
+  }
+
+  ::selection {
+    background-color: rgba(146, 117, 255, 0.32);
+    color: var(--nf-text-primary);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--nf-accent-violet);
+    outline-offset: 2px;
+  }
+
+  /* Refined dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--nf-border-subtle);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--nf-border-strong);
+  }
+}
+
+/* Tabular numeric alignment for scientific metrics, tables, and axes */
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Guarantee single custom chevron on styled selects across browsers */
+select.nf-select {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background-image: none !important;
+}
+
+select.nf-select::-ms-expand {
+  display: none;
+}
+
+select.nf-select::picker-icon {
+  display: none;
+}
+
+/* Lock React Flow canvas cleanly to Midnight Research Lab tokens */
+.react-flow__pane {
+  cursor: grab;
+}
+
+.react-flow__pane:active {
+  cursor: grabbing;
+}
+
+.react-flow__node.selected {
+  z-index: 20;
+}
+
+.react-flow__edge-path {
+  cursor: pointer;
+}
+
+/* Subtle scientific dot grid for knowledge visualization canvases */
+.nf-canvas-dots {
+  background-color: var(--nf-bg-canvas);
+  background-image: radial-gradient(
+    rgba(146, 157, 179, 0.14) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+}
+
+/* Subtle coordinate grid for graph/topology & chart containers */
+.nf-canvas-grid {
+  background-color: var(--nf-bg-canvas);
+  background-image:
+    linear-gradient(to right, rgba(41, 51, 74, 0.36) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(41, 51, 74, 0.36) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Subtle skeleton shimmer tuned to deep midnight surfaces */
+@keyframes nf-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.nf-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--nf-bg-surface) 0%,
+    var(--nf-bg-elevated) 50%,
+    var(--nf-bg-surface) 100%
+  );
+  background-size: 200% 100%;
+  animation: nf-shimmer 1.8s var(--nf-ease-out) infinite;
+}
+
+/* Gentle entrance & overlay animations */
+@keyframes nf-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes nf-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nf-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes nf-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes nf-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(12px) translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) translateY(0);
+  }
+}
+
+.nf-animate-fade-in {
+  animation: nf-fade-in var(--nf-duration-fast) var(--nf-ease-out) both;
+}
+
+.nf-animate-panel-in {
+  animation: nf-panel-in var(--nf-duration-slow) var(--nf-ease-out) both;
+}
+
+.nf-animate-menu-in {
+  animation: nf-menu-in var(--nf-duration-fast) var(--nf-ease-out) both;
+}
+
+.nf-animate-modal-in {
+  animation: nf-modal-in var(--nf-duration-base) var(--nf-ease-out) both;
+}
+
+.nf-animate-toast-in {
+  animation: nf-toast-in var(--nf-duration-base) var(--nf-ease-out) both;
+}
+
+/* Subtle restrained pulse for standby visualization beacons */
+@keyframes nf-beacon {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.nf-animate-beacon {
+  animation: nf-beacon 3.2s ease-in-out infinite;
+}
+
+/* Strictly honor user reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Honor in-app Reduced Motion preference (Settings → Appearance) */
+:root[data-nf-reduced-motion='true'] *,
+:root[data-nf-reduced-motion='true'] *::before,
+:root[data-nf-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Honor Compact Density preference (Settings → Appearance) */
+:root[data-nf-density='compact'] table th,
+:root[data-nf-density='compact'] table td {
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+}
+
+:root[data-nf-density='compact'] main > div {
+  gap: 1rem;
+}

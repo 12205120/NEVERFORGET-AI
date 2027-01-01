@@ -1,0 +1,116 @@
+/* ==========================================================================
+   NEVERFORGET AI — Locked Design Token System
+   Single source of truth for colors, typography, surfaces, elevation,
+   spacing, radii, and restrained scientific motion.
+   Do not scatter arbitrary hex colors inside components.
+   ========================================================================== */
+
+:root {
+  /* Locked Core Palette */
+  --nf-bg-base: #090d18;
+  --nf-bg-sidebar: #101729;
+  --nf-bg-surface: #151e31;
+  --nf-bg-elevated: #1b2740;
+  --nf-border-subtle: #29334a;
+
+  /* Derived Surface & Border Steps (strictly blended from locked palette) */
+  --nf-bg-canvas: #0b101e;
+  --nf-bg-topbar: rgba(16, 23, 41, 0.88);
+  --nf-bg-hover: #1f2d49;
+  --nf-bg-active: #23304f;
+  --nf-border-muted: rgba(41, 51, 74, 0.65);
+  --nf-border-strong: #374563;
+
+  /* Brand & Scientific Accents */
+  --nf-accent-violet: #9275ff;
+  --nf-accent-violet-hover: #a58dff;
+  --nf-accent-violet-soft: rgba(146, 117, 255, 0.14);
+  --nf-accent-violet-border: rgba(146, 117, 255, 0.36);
+
+  --nf-accent-cyan: #45d5d0;
+  --nf-accent-cyan-hover: #62e0dc;
+  --nf-accent-cyan-soft: rgba(69, 213, 208, 0.12);
+  --nf-accent-cyan-border: rgba(69, 213, 208, 0.32);
+
+  /* Typography Colors */
+  --nf-text-primary: #f4f5fc;
+  --nf-text-secondary: #929db3;
+  --nf-text-muted: #68748c;
+  --nf-text-inverse: #090d18;
+
+  /* Semantic Status Colors */
+  --nf-status-success: #38b98b;
+  --nf-status-success-soft: rgba(56, 185, 139, 0.14);
+  --nf-status-success-border: rgba(56, 185, 139, 0.34);
+
+  --nf-status-warning: #e8b65a;
+  --nf-status-warning-soft: rgba(232, 182, 90, 0.14);
+  --nf-status-warning-border: rgba(232, 182, 90, 0.34);
+
+  --nf-status-error: #e87585;
+  --nf-status-error-soft: rgba(232, 117, 133, 0.14);
+  --nf-status-error-border: rgba(232, 117, 133, 0.34);
+
+  /* Typography Scale */
+  --nf-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --nf-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  /* Layout Dimensions */
+  --nf-sidebar-width: 256px;
+  --nf-sidebar-collapsed-width: 68px;
+  --nf-topbar-height: 60px;
+
+  /* Border Radii (restrained, architectural) */
+  --nf-radius-xs: 4px;
+  --nf-radius-sm: 6px;
+  --nf-radius-md: 8px;
+  --nf-radius-lg: 10px;
+  --nf-radius-xl: 12px;
+
+  /* Restrained Elevation Shadows */
+  --nf-shadow-sm: 0 1px 2px rgba(4, 7, 14, 0.45);
+  --nf-shadow-md: 0 6px 20px rgba(4, 7, 14, 0.5);
+  --nf-shadow-lg: 0 16px 40px rgba(4, 7, 14, 0.62);
+  --nf-shadow-focus: 0 0 0 2px var(--nf-bg-base), 0 0 0 4px var(--nf-accent-violet);
+
+  /* Motion Timing */
+  --nf-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --nf-duration-fast: 140ms;
+  --nf-duration-base: 200ms;
+  --nf-duration-slow: 280ms;
+
+  /* Z-index Scale */
+  --nf-z-base: 0;
+  --nf-z-sticky: 20;
+  --nf-z-sidebar: 30;
+  --nf-z-overlay: 40;
+  --nf-z-modal: 50;
+  --nf-z-toast: 60;
+  --nf-z-tooltip: 70;
+}
+
+/* Complete readable alternative theme (Midnight Research Lab remains locked default) */
+:root[data-nf-theme='obsidian-slate'] {
+  --nf-bg-base: #0c0f14;
+  --nf-bg-canvas: #10141c;
+  --nf-bg-sidebar: #131822;
+  --nf-bg-topbar: rgba(19, 24, 34, 0.9);
+  --nf-bg-surface: #171c26;
+  --nf-bg-elevated: #1f2533;
+  --nf-bg-hover: #242c3d;
+  --nf-bg-active: #2a3346;
+  --nf-border-subtle: #2b3242;
+  --nf-border-muted: rgba(43, 50, 66, 0.7);
+  --nf-border-strong: #3d475c;
+  --nf-accent-violet: #9d86ff;
+  --nf-accent-violet-hover: #b09cff;
+  --nf-accent-violet-soft: rgba(157, 134, 255, 0.14);
+  --nf-accent-violet-border: rgba(157, 134, 255, 0.36);
+  --nf-accent-cyan: #4cd6d0;
+  --nf-accent-cyan-hover: #6ae0db;
+  --nf-text-primary: #f2f4f8;
+  --nf-text-secondary: #9aa3b2;
+  --nf-text-muted: #70798b;
+}

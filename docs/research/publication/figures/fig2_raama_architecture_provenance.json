@@ -1,0 +1,33 @@
+{
+  "figure_id": "fig2_raama_architecture",
+  "title": "RAAMA Implemented Architecture Diagram",
+  "status": "conceptual",
+  "data_provenance": "CONCEPTUAL_DIAGRAM",
+  "source_experiment_ids": [],
+  "dataset_and_version": "N/A (code architecture diagram)",
+  "algorithms": [
+    "risk_aware_adaptive_memory"
+  ],
+  "seeds": [],
+  "evaluation_metric": "Architecture schematic",
+  "aggregation_method": "N/A",
+  "statistical_methodology": "N/A",
+  "generation_timestamp": "2026-12-30T07:48:59.583969+00:00",
+  "software_versions": {
+    "python": "3.14.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "torch": "2.16.0+cpu",
+    "neverforget_engine": "0.8.0"
+  },
+  "output_files": {
+    "pdf": "fig2_raama_architecture.pdf",
+    "svg": "fig2_raama_architecture.svg",
+    "png": "fig2_raama_architecture.png"
+  },
+  "notes": [
+    "Matches backend/app/research/algorithms/raama.py and adaptive_allocation.py verbatim.",
+    "Known audit caveats C1 (skip-update gate) and C3 (RNG resume) disclosed honestly."
+  ]
+}

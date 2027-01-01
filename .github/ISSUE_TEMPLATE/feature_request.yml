@@ -1,0 +1,40 @@
+name: Feature request
+description: Propose a new capability, UX improvement, or engineering enhancement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem being addressed
+      description: What limitation or research friction does this solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the desired behavior or API/UI change clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefit
+      description: Who benefits (researchers, contributors, reviewers) and how?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any simpler workarounds or existing components considered?
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility & scope considerations
+      description: Mention any DB migration, API contract, model registry, or DEMO DATA vs. LIVE API impact.

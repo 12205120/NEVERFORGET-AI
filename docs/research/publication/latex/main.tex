@@ -1,0 +1,90 @@
+% Standard academic article structure (PROVISIONAL DRAFT — Phase 4.3).
+% NOTE: Uses standard LaTeX `article` class; does NOT claim compliance with any
+% specific conference/journal template until the target venue's official template is verified.
+
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{hyperref}
+\usepackage{natbib}
+
+\title{Risk-Aware Adaptive Memory Allocation for Continual Learning Under Fixed Replay Budgets}
+\author{NEVERFORGET AI Research Team\\
+\textit{Provisional Technical Manuscript Draft --- Not Ready for Submission}}
+\date{December 30, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{[PROVISIONAL DRAFT --- INCOMPLETE EXPERIMENTAL EVIDENCE.]}
+Continual learning models trained sequentially across non-stationary tasks suffer from catastrophic forgetting. Experience replay mitigates forgetting within a fixed memory budget $B$, yet standard policies allocate slots uniformly or via stream-uniform reservoir sampling regardless of task-specific interference. Prior forgetting-aware methods adapt sample \emph{retrieval} via lookahead gradients (e.g., MIR) or adapt \emph{sampling} over abundant memory (e.g., AMR), leaving open whether lightweight, gradient-free \emph{task-level quota reallocation} improves retention under strictly fixed storage with no hidden candidate pool. We formalize and evaluate \textbf{Risk-Aware Adaptive Memory Allocation (RAAMA)} inside the NEVERFORGET AI platform. In exploratory CPU experiments on a synthetic three-task heterogeneous binary domain-incremental benchmark ($B=30$, $n=8$ paired seeds), replay baselines and Learning without Forgetting significantly outperformed Naive Fine-tuning after Holm--Bonferroni correction ($m=15$, $\alpha=0.05$), whereas RAAMA ($A_2 = 0.6833 \pm 0.0882$, $F_2 = 0.3609$) did not outperform static Uniform Replay ($0.7052 \pm 0.0458$, $F_2 = 0.3297$; $p_{\text{holm}} = 1.0$) or Reservoir Sampling ($0.7052 \pm 0.0411$). Strictly causal stage $1 \rightarrow 2$ evaluation ($n=16$) yielded a $0.875$ ($7/8$) top-1 risk hit rate (Spearman $\rho = 0.4527$, $p = 0.0783$), but irreversible eviction caused RAAMA to finish $4.4\text{--}13.3\%$ below capacity with nearly twice the seed variance of Uniform Replay. \textit{[EXPERIMENT REQUIRED: real-world multi-task benchmarks with $T \ge 5\text{--}10$, validation-tuned baselines including CBRS/DER++/MIR, unconfounded ablations, unbiased probe comparisons, and power-analyzed $n \ge 15\text{--}30$ seeds.]}
+\end{abstract}
+
+\section{Introduction}
+Neural networks trained sequentially on non-stationary tasks exhibit catastrophic forgetting \citep{mccloskey1989catastrophic}. Continual learning (CL) settings are categorized into Task-IL, Domain-IL, and Class-IL \citep{vandeven2022three}. While replay with small episodic buffers provides a strong baseline \citep{chaudhry2019tiny}, standard policies (uniform per-task quotas or reservoir sampling \citep{vitter1985random}) ignore asymmetric inter-task interference. This draft examines whether strictly bounded, gradient-free task-level quota reallocation driven by retained-probe degradation improves retention over uniform allocation, without claiming novelty or superiority.
+
+\section{Related Work}
+See \texttt{../related\_work\_review.md} and \texttt{../related\_methods\_comparison.md}. Key baselines include EWC \citep{kirkpatrick2017overcoming}, Online EWC \citep{schwarz2018progress}, LwF \citep{li2018learning}, empirical Fisher analysis \citep{kunstner2019limitations}, iCaRL \citep{rebuffi2017icarl}, CBRS \citep{chrysakis2020online}, GDumb \citep{prabhu2020gdumb}, GEM \citep{lopezpaz2017gradient}, A-GEM \citep{chaudhry2019efficient}, MIR \citep{aljundi2019online}, GSS \citep{aljundi2019gradient}, ASER \citep{shim2021online}, HAL \citep{chaudhry2021using}, DER/DER++ \citep{buzzega2020dark}, Example Forgetting \citep{toneva2019empirical}, Rainbow Memory \citep{bang2021rainbow}, OCS \citep{yoon2022online}, and AMR \citep{smith2024adaptive}.
+
+\section{Problem Formulation}
+Given sequential tasks $\mathcal{T}_0, \dots, \mathcal{T}_{N-1}$ and total replay-memory budget $B \in \mathbb{Z}_{>0}$, at stage $s$ with observed tasks $\mathcal{O}_s = \{0, \dots, s\}$, RAAMA assigns integer quotas $b_t$ satisfying
+\begin{equation}
+\sum_{t \in \mathcal{O}_s} b_t \le B, \qquad 0 \le b_t \le b_{\max}.
+\end{equation}
+Under strict \emph{no-hidden-pool} enforcement, evicted samples cannot be recovered if target quotas later expand.
+
+\section{Proposed Method: RAAMA}
+For each prior task $t \in \mathcal{O}_{s-1}$ with non-empty buffer slice $M_{s-1,t}$, read-only pre- and post-training probe scores yield degradation (higher-is-better convention):
+\begin{equation}
+d_{s,t} = \max\bigl(0,\, p^{\text{before}}_{s,t} - p^{\text{after}}_{s,t}\bigr), \qquad
+r_{s,t} = \begin{cases}
+d_{s,t}, & \text{first observation},\\
+\beta r_{s-1,t} + (1 - \beta) d_{s,t}, & \text{otherwise}.
+\end{cases}
+\end{equation}
+Optional age bonus yields $r^{\text{eff}}_{s,t} = r_{s,t} + \mathbb{I}_{\text{age}} w_{\text{age}} \ln(1 + s - s_0(t))$. Weights $w_t = (\max(0, r^{\text{eff}}_{s,t}) + \varepsilon)^{\gamma}$ are converted to bounded integer quotas via deterministic largest-remainder rounding. Note: \textit{known bug C1} (\texttt{raama.py} L401--L421) starves Tasks $1+$ when dynamic rebalancing is disabled or skipped.
+
+\section{Experimental Setup}
+Synthetic CPU-only benchmark \texttt{synthetic\_domain\_il\_heterogeneous\_3task} ($N=200$, $D=4$, $T=3$, \texttt{SimpleMLP [32,16]}, \texttt{Adam lr=0.015}, $10$ epochs, \texttt{batch\_size=16}, \texttt{fresh\_optimizer\_per\_task}, \texttt{torch 2.16.0+cpu}, \texttt{cuda\_available=false}). \textit{[EXPERIMENT REQUIRED: real-world benchmarks with $T \ge 5\text{--}10$ and tuned baselines.]}
+
+\section{Results}
+\begin{table}[h]
+\centering
+\caption{Study A: Synthetic 3-task heterogeneous Domain-IL ($B=30$, $n=8$ seeds, exploratory CPU results).}
+\label{tab:main}
+\begin{tabular}{lccccc}
+\toprule
+Method & $A_2$ Mean $\pm$ SD & $F_2$ Mean & $\mathrm{BWT}_2$ & Avg Fill `/30` & Extra Bytes \\
+\midrule
+\texttt{er\_uniform\_30}   & $\mathbf{0.7052 \pm 0.0458}$ & $\mathbf{0.3297}$ & $\mathbf{-0.3297}$ & 30.00 & 2,640 \\
+\texttt{er\_reservoir\_30} & $\mathbf{0.7052 \pm 0.0411}$ & $\mathbf{0.3297}$ & $\mathbf{-0.3297}$ & 30.00 & 2,640 \\
+\texttt{raama\_risk\_30}   & $0.6833 \pm 0.0882$          & $0.3609$          & $-0.3609$          & 27.88 & 2,640 \\
+\texttt{lwf\_T2\_a0.5}     & $0.6625 \pm 0.0622$          & $0.3375$          & $-0.3375$          & 0.00  & 2,888 \\
+\texttt{ewc\_sep\_100}     & $0.5740 \pm 0.0561$          & $0.5703$          & $-0.5703$          & 0.00  & 17,328 \\
+\texttt{naive\_finetuning} & $0.5583 \pm 0.0330$          & $0.6031$          & $-0.6031$          & 0.00  & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Paired difference \texttt{er\_uniform\_30 $-$ raama\_risk\_30}: $+0.0219 \pm 0.0586$ ($p_{\text{holm}} = 1.0000$, Wilcoxon $p = 0.4609$). Full budget sweep, task-order, ablation (noting confounded \texttt{C1} rows), causal risk ($7/8$ top-1 hit rate, $\rho=0.4527$, $p=0.0783$), and failure analyses appear in \texttt{../manuscript.md}.
+
+\section{Discussion}
+Full evidence-bound interpretation appears in \texttt{../manuscript.md} Section 7. Key observation: accurate top-1 risk ranking alone does not overcome irreversible capacity loss under tight budgets ($B \le 30$).
+
+\section{Limitations}
+Synthetic low-dimensional tasks, CPU-only runtime, absent local PostgreSQL and Git archive, untuned baselines, probe memorization bias, irreversible eviction, and defects C1--C4.
+
+\section{Conclusion and Future Work}
+Current evidence does not support RAAMA superiority over static Uniform or Reservoir Replay at $B \le 30$. Future work requires fixing C1--C4, archiving runs in Git, and executing power-analyzed real-benchmark suites against CBRS, DER++, and MIR.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

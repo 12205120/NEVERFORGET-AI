@@ -1,0 +1,22 @@
+# NEVERFORGET AI — Optional ML Runtime Dependencies (Phase 2.6)
+#
+# DEFAULT (CPU-safe, works everywhere without CUDA toolkits):
+#   pip install -r requirements-ml.txt --extra-index-url https://download.pytorch.org/whl/cpu
+#
+# OR install torch explicitly from the CPU index first:
+#   pip install "torch>=2.9.0,<3.0.0" --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements-ml.txt
+#
+# NVIDIA GPU / CUDA (ONLY if your local GPU driver & PyTorch index support it):
+#   # Example for CUDA 12.x / 13.x wheels once verified for your Python version:
+#   pip install "torch>=2.9.0,<3.0.0" --index-url https://download.pytorch.org/whl/cu128
+#   # Then verify with: python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+#
+# Avoid installing TensorFlow; PyTorch is the primary framework for NEVERFORGET AI.
+
+torch>=2.9.0,<3.0.0
+numpy>=2.0.0,<3.0.0
+scipy>=1.14.0,<2.0.0
+pandas>=2.2.0,<4.0.0
+pillow>=10.0.0,<14.0.0
+matplotlib>=3.9.0,<4.0.0

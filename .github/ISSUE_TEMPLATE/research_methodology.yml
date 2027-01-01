@@ -1,0 +1,43 @@
+name: Research methodology issue
+description: Propose or question a continual-learning algorithm, protocol, metric, or statistical method.
+title: "[Research]: "
+labels: ["research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for scientific methodology, baseline fairness, data-leakage concerns, or RAAMA proposals. **Preserve negative and inconclusive results.**
+
+  - type: textarea
+    id: research_question
+    attributes:
+      label: Research question or methodological issue
+    validations:
+      required: true
+
+  - type: textarea
+    id: literature
+    attributes:
+      label: Relevant literature & primary references
+      description: Cite verified papers, venues, or arXiv IDs where applicable.
+
+  - type: textarea
+    id: proposed_change
+    attributes:
+      label: Proposed methodological change
+    validations:
+      required: true
+
+  - type: textarea
+    id: math
+    attributes:
+      label: Mathematical reasoning or definitions
+      description: State formulas, assumptions, constraints, and edge cases clearly.
+
+  - type: textarea
+    id: validation
+    attributes:
+      label: Expected experimental validation
+      description: Specify baselines, dataset/task sequences, seeds, budget B, metrics, and statistical tests.
+    validations:
+      required: true
